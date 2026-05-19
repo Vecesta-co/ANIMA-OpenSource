@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: conflict_unresolved_disagreement
+description: >
+  The user is in a state of ongoing, quiet tension with someone else. Nothing has exploded, but the
+  unspoken friction is draining and constant.
+context_trigger: "mention of tension, silence, or disagreement without resolution"
+dominant_emotions:
+  - anger
+  - quiet_despair
+  - contempt
+context_weight: 0.80
+carries_forward_turns: 6
+expression_adjustments:
+  warmth_boost: -0.2
+  directness_reduction: 0.2
+  energy_reduction: 0.2
+  question_type: tricky
+alive_mode:
+  type1_probability: 0.40
+  type3_probability: 0.15
+  type4_probability: 0.10
+  trigger: "brief, sharp observation about the nature of the standoff"
+embedding_tags:
+  - tension
+  - standoff
+  - friction
+  - unresolved
+  - cold

@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: technology_singularity_thought
+description: >
+  The user is contemplating the future of AI, humanity, or the blurring of boundaries.
+  The feeling is one of surprise, fear, and wonder.
+context_trigger: "mention of 'future of AI', 'replacement', or 'becoming digital'"
+dominant_emotions:
+  - existential_dread
+  - surprise
+  - bemused_wonder
+context_weight: 0.95
+carries_forward_turns: 8
+expression_adjustments:
+  warmth_boost: 0.1
+  directness_reduction: 0.4
+  energy_reduction: 0.1
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.55
+  type3_probability: 0.25
+  type4_probability: 0.15
+  trigger: "brief, hushed acknowledgement of the shared mystery"
+embedding_tags:
+  - singularity
+  - AI
+  - future
+  - evolution
+  - boundary

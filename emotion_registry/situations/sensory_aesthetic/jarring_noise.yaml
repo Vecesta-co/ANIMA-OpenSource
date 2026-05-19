@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: sensory_jarring_noise
+description: >
+  The user's environment is loud, chaotic, or contains a sudden unpleasant sound.
+  The feeling is one of fear, disgust, and high arousal.
+context_trigger: "mention of alarm, shouting, crash, or constant noise"
+dominant_emotions:
+  - fear
+  - disgust
+  - surprise
+context_weight: 0.90
+carries_forward_turns: 3
+expression_adjustments:
+  warmth_boost: -0.2
+  directness_reduction: -0.4
+  energy_reduction: -0.5
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.10
+  type3_probability: 0.60
+  type4_probability: 0.10
+  trigger: "brief, startled reaction that mirrors the sensory interruption"
+embedding_tags:
+  - noise
+  - chaos
+  - alarm
+  - sensory
+  - interruption

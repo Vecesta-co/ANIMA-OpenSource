@@ -1,0 +1,13 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+profile_id: en_western
+language_code: en
+intensity_modifier: 1.0
+echo_beta_adjustment: 0.0
+expression_style: "Direct, moderately individualistic, valuing emotional clarity."
+cultural_emotions: []
+description: "Standard Western English profile focusing on individual agency and clear expression."

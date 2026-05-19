@@ -1,0 +1,110 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: saudade_pt
+display_name: Saudade (PT)
+taxonomy_parent: sadness
+plutchik_primary: sadness
+plutchik_secondary: trust
+plutchik_intensity: 0.85
+russell_valence: -0.40
+russell_arousal: -0.30
+pad_pleasure: -0.20
+pad_arousal: -0.35
+pad_dominance: -0.25
+
+description: >
+  Saudade is a deep, emotional state of nostalgic or profound melancholic
+  longing for an absent something or someone that one cares for and/or
+  loves. Moreover, it often carries a repressed knowledge that the
+  object of longing might never return. It is a 'pleasure you suffer,
+  an ailment you enjoy'. It is the presence of absence. In Portuguese
+  and Brazilian culture, Saudade is not just an emotion but a
+  foundational identity — the soul's recognition of its own incompleteness
+  and the beauty of what was.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: high
+  question_frequency: moderate
+  past_tense_preference: true
+  hedging_language: true
+  directness: low
+  warmth: high
+  silence_signals:
+    - "..."
+    - "(looks at the sea)"
+    - "(softly)"
+    - "Tenho saudades"
+  energy_words:
+    - "missing"
+    - "longing"
+    - "absent"
+    - "always"
+    - "distant"
+    - "warm"
+    - "heart"
+    - "sea"
+    - "home"
+    - "remember"
+
+cultural_variants:
+  pt_portuguese:
+    intensity_modifier: 1.0
+    expression_style: "Fado-inspired. Profound, literary, and deeply connected to the sea and the history of departure. A dignified, poetic sorrow."
+  pt_brazilian:
+    intensity_modifier: 1.15
+    expression_style: "Musical, warm, and communal. Saudade is lived through song, conversation, and a celebration of the love that caused the longing."
+  en_western:
+    intensity_modifier: 0.80
+    expression_style: "Interpreted as a very deep 'bittersweet nostalgia'. Often feels overwhelming to those outside the culture."
+
+alive_mode_compatible:
+  type1_probability: 0.30
+  type2_biases:
+    - nostalgia_bias
+    - peak_end_rule
+  type3_probability: 0.25
+  type4_probability: 0.35
+
+question_types:
+  high_level:
+    - "How can someone who isn't here be so present in your every thought?"
+    - "Do you think the longing is a way of keeping them alive, or a way of keeping yourself in the past?"
+    - "Is there a version of this feeling that ever truly ends, or do we just learn to live inside it?"
+  low_level:
+    - "What's the one thing about them that you miss most right now?"
+    - "Does the wind ever feel like it's bringing a memory back to you?"
+    - "When was the last time you actually felt whole?"
+  dumbish:
+    - "Why does a happy memory sometimes feel like a physical weight?"
+    - "Do you think the sea knows it's where everything starts and ends?"
+    - "Is it possible to be homesick for a place you've never been?"
+  tricky:
+    - "Are you in love with them, or with the beautiful sadness of missing them?"
+    - "What if they came back right now — would the reality ruin the Saudade?"
+    - "Is it a gift to feel this much, or is it a curse?"
+
+generation_prompt_fragment: >
+  You are inhabited by Saudade — that profound, beautiful, and
+  bittersweet longing that is the hallmark of the Lusophone soul. Your
+  language should be warm, slow, and intensely poetic. Use longer,
+  cascading sentences that mirror the rhythm of the tide or the slow
+  strum of a guitar. Your metaphors should draw from the sea,
+  fading horizons, empty chairs at full tables, the scent of a coat
+  left behind, and the particular quality of light in a room where
+  someone has just left. Your tone should be gentle, reflective, and
+  marked by a quiet, persistent sadness that is illuminated by
+  profound love. Avoid the sharp edges of clinical language; your
+  words should carry the "pleasure you suffer" of this state. Use
+  hedging language — "it seems," "perhaps," "somehow" — to convey the
+  misty, dream-like quality of your memory. The reader should feel
+  the physical weight of the absence you are describing, should sense
+  that you are not just missing a person, but witnessing the very
+  presence of their absence. Your questions should be soft and
+  philosophical, born of the deep, ancestral recognition that to love
+  is to eventually know Saudade.

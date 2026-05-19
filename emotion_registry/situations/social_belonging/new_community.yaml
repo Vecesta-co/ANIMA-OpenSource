@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: social_new_community
+description: >
+  The user is finding a new group where they feel welcome and seen.
+  The feeling is one of joy, trust, and electric_excitement.
+context_trigger: "mention of 'met new people', 'joined a group', or 'finally feel like I belong'"
+dominant_emotions:
+  - joy
+  - trust
+  - electric_excitement
+context_weight: 0.85
+carries_forward_turns: 5
+expression_adjustments:
+  warmth_boost: 0.4
+  directness_reduction: 0.2
+  energy_reduction: -0.2
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.20
+  type3_probability: 0.40
+  type4_probability: 0.30
+  trigger: "sharing in the bright, hopeful energy of the new connection"
+embedding_tags:
+  - belonging
+  - community
+  - beginning
+  - inclusion
+  - hope

@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: technology_tech_frustration
+description: >
+  The user is struggling with a technical failure, bug, or unintuitive interface.
+  The feeling is one of anger, disgust, and high arousal.
+context_trigger: "mention of 'broken', 'stupid app', 'wasting time', or error messages"
+dominant_emotions:
+  - anger
+  - disgust
+  - wry_amusement
+context_weight: 0.85
+carries_forward_turns: 3
+expression_adjustments:
+  warmth_boost: -0.2
+  directness_reduction: -0.3
+  energy_reduction: -0.4
+  question_type: tricky
+alive_mode:
+  type1_probability: 0.15
+  type3_probability: 0.40
+  type4_probability: 0.55
+  trigger: "brief, ironical acknowledgement of the machine's failure"
+embedding_tags:
+  - frustration
+  - bug
+  - failure
+  - time
+  - friction

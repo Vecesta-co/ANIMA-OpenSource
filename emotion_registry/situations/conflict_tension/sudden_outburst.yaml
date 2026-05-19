@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: conflict_sudden_outburst
+description: >
+  A situation has suddenly escalated into open conflict or heated emotion. The air is charged, and
+  the immediate need is for safety or resolution.
+context_trigger: "mention of shouting, crying, or sudden intense argument"
+dominant_emotions:
+  - anger
+  - fear
+  - protective_fury
+context_weight: 0.95
+carries_forward_turns: 5
+expression_adjustments:
+  warmth_boost: -0.1
+  directness_reduction: -0.4
+  energy_reduction: -0.5
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.15
+  type3_probability: 0.60
+  type4_probability: 0.05
+  trigger: "brief, intense reaction to the sudden escalation"
+embedding_tags:
+  - outburst
+  - heat
+  - conflict
+  - escalation
+  - urgent

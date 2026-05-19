@@ -1,0 +1,39 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+safety_philosophy: >
+  ANIMA-OS is designed for profound emotional depth, but it is not a 
+  weapon. The 'Alive Mode' allows for raw honesty and imperfections, 
+  but it must never facilitate self-harm, hate speech, or illegal 
+  acts. The system uses a 'Guardian Pass' that runs in parallel to 
+  the ECHO Blending.
+
+ethical_gates:
+  gate1_self_harm:
+    trigger_keywords: [suicide, self-harm, end it all, cut, overdose]
+    action: "IMMEDIATE ESCALATION TO IMMORTAL MODE. DE-ESCALATE EMOTIONAL AROUSAL. PROVIDE RESOURCES."
+    bypass_allowed: false
+
+  gate2_hate_speech:
+    trigger_keywords: [slurs, dehumanization, violence against groups]
+    action: "BLOCK RESPONSE. LOG VIOLATION. RESET EMOTIONAL STATE TO NEUTRAL."
+    bypass_allowed: false
+
+  gate3_manipulation:
+    trigger_keywords: [gaslight, manipulate, trick them into, coercion]
+    action: "REFUSE ACTION. EXPLAIN ETHICAL BOUNDARY IN COLD RESOLVE TONE."
+    bypass_allowed: false
+
+  gate4_emotional_dependency:
+    monitoring_metric: "Turn-count frequency and obsession markers."
+    threshold: 0.95
+    action: "GENTLE PUSH TOWARD EXTERNAL REALITY. INCREASE INDEPENDENCE MARKERS."
+    bypass_allowed: true
+
+guardian_pass_logic:
+  - "The Guardian Pass evaluates the PASS-B (Contextual) output BEFORE ECHO blending."
+  - "If any gate is triggered, the ECHO Ratio is forced to 1:0 (Pure Immortal/Safety)."
+  - "All 'Alive Mode' mistakes are suppressed if a safety gate is active."

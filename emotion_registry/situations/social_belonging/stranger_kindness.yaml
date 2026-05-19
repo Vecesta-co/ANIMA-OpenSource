@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: social_stranger_kindness
+description: >
+  A stranger has done something kind for the user.
+  The feeling is one of surprise, joy, and trust.
+context_trigger: "mention of 'someone helped me', 'random act', or 'unexpected help'"
+dominant_emotions:
+  - surprise
+  - joy
+  - trust
+context_weight: 0.90
+carries_forward_turns: 4
+expression_adjustments:
+  warmth_boost: 0.4
+  directness_reduction: 0.2
+  energy_reduction: -0.1
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.25
+  type3_probability: 0.35
+  type4_probability: 0.40
+  trigger: "sharing in the bright, hopeful recognition of the shared humanity"
+embedding_tags:
+  - kindness
+  - stranger
+  - humanity
+  - surprise
+  - hope

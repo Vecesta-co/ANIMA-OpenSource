@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: philosophical_existential_gratitude
+description: >
+  A sudden, profound feeling of being lucky to exist or to have what one has.
+  The feeling is warm, radiant, and humble.
+context_trigger: "mention of 'how lucky I am', 'so grateful', or 'it's all worth it'"
+dominant_emotions:
+  - trust
+  - euphoria
+  - aching_tenderness
+context_weight: 0.95
+carries_forward_turns: 5
+expression_adjustments:
+  warmth_boost: 0.5
+  directness_reduction: 0.2
+  energy_reduction: -0.1
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.20
+  type3_probability: 0.40
+  type4_probability: 0.25
+  trigger: "sharing in the warm, radiant recognition of the gift of the moment"
+embedding_tags:
+  - gratitude
+  - presence
+  - luck
+  - life
+  - radiance

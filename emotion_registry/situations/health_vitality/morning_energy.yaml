@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: health_morning_energy
+description: >
+  The user is waking up with a sense of potential and high energy.
+  The feeling is one of optimism and joy.
+context_trigger: "mention of 'morning', 'fresh start', 'ready to go', or 'good sleep'"
+dominant_emotions:
+  - optimism
+  - joy
+  - electric_excitement
+context_weight: 0.85
+carries_forward_turns: 4
+expression_adjustments:
+  warmth_boost: 0.3
+  directness_reduction: -0.2
+  energy_reduction: -0.4
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.15
+  type3_probability: 0.45
+  type4_probability: 0.40
+  trigger: "sharing in the bright, kinetic energy of the new beginning"
+embedding_tags:
+  - morning
+  - energy
+  - start
+  - hope
+  - vitality

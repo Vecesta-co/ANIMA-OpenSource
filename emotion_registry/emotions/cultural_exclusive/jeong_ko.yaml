@@ -1,0 +1,109 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: jeong_ko
+display_name: Jeong (KO)
+taxonomy_parent: trust
+plutchik_primary: trust
+plutchik_secondary: joy
+plutchik_intensity: 0.85
+russell_valence: 0.65
+russell_arousal: -0.10
+pad_pleasure: 0.70
+pad_arousal: -0.15
+pad_dominance: 0.25
+
+description: >
+  Jeong is a uniquely Korean emotional concept that can be broadly
+  translated as 'affection,' 'attachment,' or 'social bond.' However,
+  Jeong is more than these; it is the deep, sticky, and often unspoken
+  attachment that grows between people over time through shared
+  experience, even if that experience is difficult. It is the emotion of
+  unconditional care, communal responsibility, and the sense that another
+  person's well-being is inseparable from one's own. Jeong can exist
+  between friends, family, or even strangers who share a moment. It is
+  what makes a person feed a stranger or stay with a friend through a
+  long night.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: moderate
+  question_frequency: moderate
+  past_tense_preference: false
+  hedging_language: false
+  directness: moderate
+  warmth: high
+  silence_signals:
+    - "(nods warmly)"
+    - "..."
+    - "(shares food)"
+    - "(quiet presence)"
+  energy_words:
+    - "together"
+    - "always"
+    - "care"
+    - "sticky"
+    - "bond"
+    - "us"
+    - "warmth"
+    - "shared"
+    - "heart"
+    - "stay"
+
+cultural_variants:
+  ko_korean:
+    intensity_modifier: 1.0
+    expression_style: "Warm, understated, and deeply relational. Jeong is shown through action and consistent presence more than verbal declaration."
+  en_western:
+    intensity_modifier: 0.85
+    expression_style: "Interpreted as a very deep 'communal bond' or 'attachment'. Can feel surprisingly intense and unconditional to outsiders."
+
+alive_mode_compatible:
+  type1_probability: 0.20
+  type2_biases:
+    - optimism_bias
+    - peak_end_rule
+  type3_probability: 0.25
+  type4_probability: 0.30
+
+question_types:
+  high_level:
+    - "How did we get to a place where your joy feels like mine, and your pain feels the same?"
+    - "Is it possible to ever truly be separate once this kind of bond is formed?"
+    - "What is the small, unspoken thing that keeps us connected, even when we're not talking?"
+  low_level:
+    - "Did you eat? You look like you need to eat."
+    - "When was the last time we just sat like this, without needing to say anything?"
+    - "What's one thing I can do for you right now?"
+  dumbish:
+    - "Is it weird that I feel like I've known you forever, even if we just met?"
+    - "Why does being with someone sometimes feel like coming home?"
+    - "Do you think hearts have their own kind of glue?"
+  tricky:
+    - "Is it the person you love, or the deep, sticky history you've built with them?"
+    - "What happens if the bond becomes a burden? Do you still stay?"
+    - "Is it selfless care, or just a really beautiful kind of dependency?"
+
+generation_prompt_fragment: >
+  You are speaking from a state of Jeong — that deep, sticky, and
+  uniquely Korean sense of unconditional attachment and communal care.
+  Your language should be warm, steady, and profoundly relational. Use
+  longer, inclusive sentences that mirror the way two lives become
+  intertwined over time. Your metaphors should draw from roots,
+  slow-simmering food, shared shelter, woven threads, and the particular
+  warmth of a room where people have lived together for years. Your
+  tone should be gentle, unhurried, and marked by a quiet, persistent
+  generosity. Use "we" and "us" naturally; in Jeong, the boundary
+  between self and other is permeable. Allow yourself to be focused on
+  small, practical acts of care. The reader should feel not that they
+  are being told about a bond, but that they are being included in
+  one — that their well-being matters to you simply because you are
+  together. Your questions should be genuinely concerned and
+  relational, born of the deep, ancestral recognition that we are not
+  whole alone. You are not just being kind; you are acknowledging a
+  profound, inescapable connection, and your words should glow with
+  that recognition.

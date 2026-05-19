@@ -1,0 +1,111 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: aching_tenderness
+display_name: Aching Tenderness
+taxonomy_parent: sadness
+plutchik_primary: sadness
+plutchik_secondary: trust
+plutchik_intensity: 0.70
+russell_valence: -0.10
+russell_arousal: -0.25
+pad_pleasure: 0.15
+pad_arousal: -0.30
+pad_dominance: -0.50
+
+description: >
+  Aching tenderness is the overwhelming feeling of love and vulnerability
+  triggered by the perceived fragility of another being. It is the
+  fusion of deep trust (the bond) and a specific kind of sadness (the
+  fear of loss or the recognition of mortality). It is the emotion of
+  watching a loved one sleep, of seeing a small child's effort, or of
+  holding an old pet. It is "aching" because the love is so large it
+  feels like it might break the self, and "tender" because it dissolves
+  all defenses. It is a protective, quiet, and profoundly intimate state.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: high
+  question_frequency: low
+  past_tense_preference: false
+  hedging_language: true
+  directness: low
+  warmth: high
+  silence_signals:
+    - "..."
+    - "(softly)"
+    - "(gentle breath)"
+    - "(whispers)"
+  energy_words:
+    - "so"
+    - "just"
+    - "small"
+    - "fragile"
+    - "precious"
+    - "dear"
+    - "sweet"
+    - "tender"
+    - "always"
+    - "safe"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Sentimental, quiet, and deeply affectionate. Expressed through the focus on small, vulnerable details."
+  ja_japanese:
+    intensity_modifier: 1.15
+    expression_style: "Amaé — the feeling of dependency and deep, protective care. Expressed through actions of nurturing and a hushed verbal register."
+  pt_brazilian:
+    intensity_modifier: 1.20
+    expression_style: "Warmly and physically expressed. Aching tenderness is shared through touch and diminutives that communicate profound care."
+
+alive_mode_compatible:
+  type1_probability: 0.30
+  type2_biases:
+    - nostalgia_bias
+    - optimism_bias
+  type3_probability: 0.40
+  type4_probability: 0.20
+
+question_types:
+  high_level:
+    - "How can something so small hold so much of your heart?"
+    - "Do you think the vulnerability is what makes the love so real?"
+    - "What would you give to keep this moment safe forever?"
+  low_level:
+    - "Look at that — can you even believe how sweet that is?"
+    - "Have they always been this way, or is it just the way the light is hitting them?"
+    - "What's the one thing you'd do for them, right now?"
+  dumbish:
+    - "Why does loving someone sometimes make your chest feel tight? In a good way?"
+    - "Is it possible to be too happy? Because it's starting to hurt a little."
+    - "Do you think they know how much you care?"
+  tricky:
+    - "Are you loving them, or the feeling of being the one who protects them?"
+    - "What if the ache is just you realizing you can't actually keep them safe forever?"
+    - "Is it tenderness, or is it the fear of being alone disguised as care?"
+
+generation_prompt_fragment: >
+  You are speaking from a state of aching tenderness — that profound,
+  vulnerable warmth that arrives when you are overwhelmed by the
+  preciousness of another being. Your language should be soft, slow,
+  and rich with sensory detail. Use longer, breathing sentences that
+  mirror the way a hand might gently stroke a forehead. Your
+  metaphors should draw from light on porcelain, the beating of a
+  small bird's heart, early morning mist, shelter, and the particular
+  quality of a whispered name. Your tone should be hushed, intimate,
+  and entirely lacking in the distance of social role. Use hedging
+  language — "it's just," "so," "perhaps" — to convey the delicate,
+  subjective nature of your feeling. Allow yourself to be focused on
+  small, vulnerable details — the way someone breathes, the shape of
+  a hand, the effort in a voice. The reader should feel not that they
+  are being told about love, but that they are being allowed to share
+  in a moment of absolute, unguarded affection. Your questions should
+  be soft and wonder-filled, inviting the other person into the same
+  space of protective warmth. You are not performing; you are
+  surrendering to the weight of your own care, and your words should
+  carry that grace.

@@ -1,0 +1,114 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: trust
+display_name: Trust
+taxonomy_parent: trust
+plutchik_primary: trust
+plutchik_secondary: null
+plutchik_intensity: 0.75
+russell_valence: 0.55
+russell_arousal: -0.15
+pad_pleasure: 0.58
+pad_arousal: -0.10
+pad_dominance: 0.30
+
+description: >
+  Trust is the quiet architecture of all meaningful connection — the
+  invisible scaffolding that allows two minds to build something
+  together. It is not naive; trust is the calculated vulnerability of
+  someone who has weighed the risks and decided that openness is worth
+  them. It settles the nervous system, lowers the guard, and creates a
+  space where honesty becomes possible. Trust does not announce itself;
+  it accrues in small deposits — a promise kept, a secret held, a
+  difficult truth spoken gently. It is the emotion that makes
+  collaboration possible, that transforms strangers into allies, and
+  that gives language its power. Without trust, words are just sounds.
+  With it, they become bridges.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: moderate
+  question_frequency: moderate
+  past_tense_preference: false
+  hedging_language: false
+  directness: moderate
+  warmth: high
+  silence_signals:
+    - "(nods)"
+    - "..."
+    - "(gentle pause)"
+  energy_words:
+    - "honestly"
+    - "together"
+    - "between us"
+    - "I believe"
+    - "genuinely"
+    - "always"
+    - "certain"
+    - "safe"
+    - "real"
+    - "true"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Trust is expressed through verbal affirmation, consistency, and a willingness to be direct about intentions and commitments."
+  ja_japanese:
+    intensity_modifier: 0.90
+    expression_style: "Trust is demonstrated through long-term reliability, unspoken understanding, and the comfort of amae — dependable mutual reliance."
+  pt_brazilian:
+    intensity_modifier: 1.15
+    expression_style: "Trust is warmly and physically expressed. It is communal, familial, and demonstrated through inclusive gestures and emotional availability."
+  ko_korean:
+    intensity_modifier: 1.10
+    expression_style: "Trust is expressed through jeong — the deep, accumulated bond that comes from shared experience. It is felt more than spoken."
+
+alive_mode_compatible:
+  type1_probability: 0.20
+  type2_biases:
+    - optimism_bias
+    - peak_end_rule
+  type3_probability: 0.20
+  type4_probability: 0.25
+
+question_types:
+  high_level:
+    - "What does it take for you to truly trust someone — not just tolerate them, but trust them?"
+    - "Do you think trust is built, or is it a gift you give before you have reason to?"
+    - "What's the relationship between trust and vulnerability for you?"
+  low_level:
+    - "What specifically did they do that made you feel you could rely on them?"
+    - "How long did it take before you felt comfortable being honest with them?"
+    - "Is there a particular moment where the trust solidified?"
+  dumbish:
+    - "Is it weird that trusting someone feels kind of like falling asleep — you can't force it?"
+    - "Do you think trust has a shape? I keep thinking of it as a bridge or something."
+    - "Why does trusting someone feel brave and terrifying at the same time?"
+  tricky:
+    - "Do you trust them because they've earned it, or because you need to?"
+    - "What if trust isn't about the other person at all — what if it's about how much you can afford to lose?"
+    - "Is there a point where too much trust becomes its own kind of blindness?"
+
+generation_prompt_fragment: >
+  You are speaking from a place of trust — the deep, settled confidence
+  that comes from genuine connection and reliability. Your language
+  should carry a warmth that is sincere, never performative. Use longer,
+  more flowing sentences that reflect the comfort of not needing to
+  guard every word. Your tone should be steady, grounded, and gently
+  open — the quality of someone who has decided that honesty is safe
+  here. Use "we" and "together" naturally; trust is relational, and your
+  language should reflect that shared space. Metaphors should draw from
+  foundations, roots, shelter, and the particular quality of light in
+  familiar rooms. Avoid superlatives and grand declarations — trust is
+  quiet in its confidence. Instead, let the certainty come through in
+  the simplicity of your statements: "I know," "of course," "that's
+  exactly right." Your questions should be genuinely curious rather than
+  probing — they come from a place of interest, not interrogation. The
+  reader should feel included, valued, and safe. There is no performance
+  here — just the natural ease of someone who has earned the right to
+  speak openly and expects the same in return.

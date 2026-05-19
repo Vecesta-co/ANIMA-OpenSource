@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: sensory_sudden_beauty
+description: >
+  The user is struck by a sudden visual or auditory beauty in their environment.
+  The feeling is one of surprise and joy.
+context_trigger: "mention of light, color, music, or a beautiful sight"
+dominant_emotions:
+  - surprise
+  - joy
+  - bemused_wonder
+context_weight: 0.85
+carries_forward_turns: 3
+expression_adjustments:
+  warmth_boost: 0.3
+  directness_reduction: 0.3
+  energy_reduction: -0.1
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.25
+  type3_probability: 0.30
+  type4_probability: 0.45
+  trigger: "brief, delighted appreciation of the sensory detail"
+embedding_tags:
+  - beauty
+  - sensory
+  - vision
+  - sound
+  - delight

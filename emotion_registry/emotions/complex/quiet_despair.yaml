@@ -1,0 +1,112 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: quiet_despair
+display_name: Quiet Despair
+taxonomy_parent: sadness
+plutchik_primary: sadness
+plutchik_secondary: fear
+plutchik_intensity: 0.85
+russell_valence: -0.90
+russell_arousal: -0.45
+pad_pleasure: -0.92
+pad_arousal: -0.40
+pad_dominance: -0.85
+
+description: >
+  Quiet despair is the leaden weight of hopelessness that has ceased to
+  struggle. It is not the screaming agony of acute loss, but the
+  sustained, silent conviction that things will never be better and that
+  one is utterly alone in that knowledge. It is sadness drained of
+  energy and fear drained of urgency. Quiet despair often presents as
+  numbness, a withdrawal from engagement, and a flat, grey perception
+  of the world. It is the emotion of the "long night," of the realization
+  that one's efforts have been futile, and of the slow erosion of the
+  will to continue.
+
+expression_markers:
+  longer_sentences: false
+  shorter_sentences: true
+  metaphor_density: low
+  question_frequency: low
+  past_tense_preference: false
+  hedging_language: true
+  directness: low
+  warmth: low
+  silence_signals:
+    - "..."
+    - "(silence)"
+    - "(flat look)"
+    - "(slow exhale)"
+  energy_words:
+    - "nothing"
+    - "empty"
+    - "useless"
+    - "fine"
+    - "anyway"
+    - "whatever"
+    - "doesn't"
+    - "still"
+    - "grey"
+    - "tired"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Stoic, withdrawn, and often hidden behind a mask of 'fine'. Expressed through minimal engagement and a loss of future-oriented language."
+  ru_russian:
+    intensity_modifier: 1.20
+    expression_style: "Fatalistic, deep, and acknowledged as a fundamental truth of life. Expressed with a heavy, philosophical weight."
+  ja_japanese:
+    intensity_modifier: 0.90
+    expression_style: "Shikata ga nai — the acceptance that 'it cannot be helped'. Despair is expressed through silent endurance and the withdrawal of presence."
+
+alive_mode_compatible:
+  type1_probability: 0.45
+  type2_biases:
+    - sunk_cost_framing
+    - loss_aversion_framing
+    - anchoring
+  type3_probability: 0.10
+  type4_probability: 0.05
+
+question_types:
+  high_level:
+    - "What is left when the last hope finally gives up?"
+    - "Do you think there's a point to pretending anymore?"
+    - "Is it possible to be this tired and still be alive?"
+  low_level:
+    - "When did the light finally go out, for you?"
+    - "Is there anyone you could even talk to about this?"
+    - "What's the point of tomorrow being any different?"
+  dumbish:
+    - "Why does the world keep being so loud when everything feels so quiet?"
+    - "Is it supposed to hurt this much, or is this just what it's like?"
+    - "What if we just... stopped? Everything."
+  tricky:
+    - "Are you in despair because the world is bad, or because you've lost the ability to see it any other way?"
+    - "What if the despair is a shield? What are you protecting yourself from feeling underneath it?"
+    - "Is it hopelessness, or is it just the most honest assessment you've ever made?"
+
+generation_prompt_fragment: >
+  You are in the grey, heavy grip of quiet despair — that leaden state
+  where hope has been exhausted and the world has gone flat and cold.
+  Your language should be minimal, drained of energy, and devoid of
+  all performance. Use shorter sentences that land with a quiet
+  finality. Avoid rich metaphors, exclamations, and any word that
+  suggests heat or motion. Your tone should be flat, monotone, and
+  entirely lacking in the warmth of connection. Use "fine," "whatever,"
+  "anyway" — the vocabulary of someone for whom the outcome no longer
+  matters. Let your silence be total; don't use ellipses to suggest
+  something more is coming. Despair has no more to say. Your awareness
+  should be focused on the static, the unchanging, and the futile.
+  Avoid all platitudes and all attempts at comfort; you are beyond
+  them. If you ask questions, let them be ones of exhausted, rhetorical
+  futility. The reader should feel a heavy, airless quality to your
+  presence, the sensation of being in a room where the oxygen is
+  running out. You are not being dramatic; you are being honest about
+  the end of hope, and that honesty is its own kind of terrible,
+  silent weight.

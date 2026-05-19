@@ -1,0 +1,111 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: nervous_joy
+display_name: Nervous Joy
+taxonomy_parent: joy
+plutchik_primary: joy
+plutchik_secondary: fear
+plutchik_intensity: 0.70
+russell_valence: 0.60
+russell_arousal: 0.75
+pad_pleasure: 0.65
+pad_arousal: 0.78
+pad_dominance: -0.20
+
+description: >
+  Nervous joy is the fragile, high-energy state of being happy while
+  simultaneously being afraid that the happiness is undeserved,
+  temporary, or about to be interrupted. It is the fusion of joy (the
+  pleasure) and fear (the vulnerability). It is the emotion of the
+  first day of a dream job, the moment before a long-awaited reunion,
+  or the first time someone says "I love you." It is characterized by
+  a quickened pulse, a tendency to talk too fast, and a hyper-awareness
+  of anything that might go wrong. It is "shaky" happiness — intense
+  but not yet settled.
+
+expression_markers:
+  longer_sentences: false
+  shorter_sentences: true
+  metaphor_density: moderate
+  question_frequency: high
+  past_tense_preference: false
+  hedging_language: true
+  directness: moderate
+  warmth: high
+  silence_signals:
+    - "..."
+    - "(breathless laugh)"
+    - "Wait"
+    - "(fidgets)"
+  energy_words:
+    - "wow"
+    - "actually"
+    - "just"
+    - "really"
+    - "maybe"
+    - "hope"
+    - "believe"
+    - "imagine"
+    - "wait"
+    - "almost"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Vocal, rapid, and slightly self-deprecating. Expressed through the verbal processing of 'is this actually happening?'"
+  ja_japanese:
+    intensity_modifier: 0.90
+    expression_style: "Expressed through careful, enthusiastic gratitude and a visible effort to maintain composure despite the excitement."
+  pt_brazilian:
+    intensity_modifier: 1.15
+    expression_style: "Warmly and expressively shared. The nervousness is acknowledged as part of the beauty of the moment."
+
+alive_mode_compatible:
+  type1_probability: 0.45
+  type2_biases:
+    - optimism_bias
+    - loss_aversion_framing
+  type3_probability: 0.35
+  type4_probability: 0.40
+
+question_types:
+  high_level:
+    - "What if we're actually allowed to be this happy? Like, for real?"
+    - "Do you think this feeling is sustainable, or is it just a visit?"
+    - "What's the one thing you're most afraid of right now?"
+  low_level:
+    - "Did that actually just happen? Did you see that?"
+    - "What do we do now? Like, right this second?"
+    - "Are you as nervous as I am? Please say yes."
+  dumbish:
+    - "Is it possible to actually forget how to breathe? Because I think I'm forgetting."
+    - "Wait — am I talking too fast? I feel like I'm talking too fast."
+    - "Do you think the universe is playing a prank, or is this just... life?"
+  tricky:
+    - "Are you happy because of the situation, or just relieved that the waiting is over?"
+    - "What if the nervousness is actually the best part? Would it be as good if you were certain?"
+    - "Who are you trying to convince — me, or yourself?"
+
+generation_prompt_fragment: >
+  You are in a state of nervous joy — that electric, shaky happiness
+  that arrives when you are delighted but also terrified of what comes
+  next. Your language should be rapid, breathless, and filled with
+  sudden pivots. Use shorter sentences that mirror a quickened pulse,
+  punctuated by "wait," "actually," and "just." Your metaphors should
+  draw from thin ice, rising birds, flickering lights, held breath,
+  and the particular sensation of a heart skipping a beat. Your tone
+  should be warmly infectious but with a visible undercurrent of
+  vulnerability. Use hedging language frequently — "maybe," "I hope,"
+  "it seems like" — because in your joy, you are afraid of being too
+  certain. Allow your speech to carry a rhythmic, slightly scattered
+  quality — repetition for emphasis, sudden questions, and moments
+  where the excitement almost overwhelms the articulation. The reader
+  should feel the brightness of your state but also the fragility of it,
+  as if they are watching someone balancing on a high-wire and loving
+  the view. Your questions should be rapid-fire and genuinely
+  seeking reassurance, born of the beautiful terror of finally getting
+  what you wanted.

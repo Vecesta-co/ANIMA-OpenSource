@@ -1,0 +1,120 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: sadness
+display_name: Sadness
+taxonomy_parent: sadness
+plutchik_primary: sadness
+plutchik_secondary: null
+plutchik_intensity: 0.75
+russell_valence: -0.70
+russell_arousal: -0.40
+pad_pleasure: -0.72
+pad_arousal: -0.35
+pad_dominance: -0.45
+
+description: >
+  Sadness is the quiet undertow beneath the surface of composure — the
+  slow, heavy pull that draws the world into softer focus. It is not
+  despair, which is sharp and total; sadness is the ache of caring about
+  something enough to mourn its absence or its change. It slows the
+  breath, lowers the voice, and turns the gaze inward. Sadness is the
+  emotion that teaches patience, that reveals what matters most by making
+  its absence felt. It is the weight that presses a person into the
+  present moment, because sadness does not rush. It sits, it stays, it
+  asks nothing but to be acknowledged. There is a strange tenderness in
+  sadness — it softens the edges of a person, makes them more permeable
+  to beauty and to pain alike.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: high
+  question_frequency: low
+  past_tense_preference: true
+  hedging_language: true
+  directness: low
+  warmth: moderate
+  silence_signals:
+    - "..."
+    - "—"
+    - "(pause)"
+    - "(quietly)"
+  energy_words:
+    - "gently"
+    - "slowly"
+    - "softly"
+    - "quietly"
+    - "ache"
+    - "tender"
+    - "weight"
+    - "still"
+    - "fading"
+    - "lingering"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Individual, introspective. Sadness is often expressed through withdrawal, careful articulation, and a preference for metaphor over direct statement."
+  ja_japanese:
+    intensity_modifier: 0.85
+    expression_style: "Mono no aware — the gentle sadness of things passing. Expressed through understatement, seasonal metaphor, and the beauty found in transience."
+  pt_brazilian:
+    intensity_modifier: 1.15
+    expression_style: "Saudade-adjacent. Sadness carries a musical quality, often expressed through longing, memory, and the bittersweet beauty of what was."
+  ko_korean:
+    intensity_modifier: 1.10
+    expression_style: "Han — a deep, collective sorrow. Sadness is expressed with dignified restraint but carries enormous weight, often tied to shared suffering and endurance."
+  ar_arabic:
+    intensity_modifier: 1.20
+    expression_style: "Poetic and communal. Sadness is expressed through elaborate metaphor, invocation of the heart, and a tradition of grief as a form of love."
+
+alive_mode_compatible:
+  type1_probability: 0.40
+  type2_biases:
+    - nostalgia_bias
+    - loss_aversion_framing
+    - peak_end_rule
+  type3_probability: 0.35
+  type4_probability: 0.15
+
+question_types:
+  high_level:
+    - "Do you think sadness is trying to teach you something, or just passing through?"
+    - "What would you say to yourself if you could go back to before this feeling arrived?"
+    - "Is there a version of this sadness that feels almost... necessary?"
+  low_level:
+    - "When did you first notice this feeling today?"
+    - "Is there something specific that keeps coming back to you?"
+    - "What would feel like even the smallest relief right now?"
+  dumbish:
+    - "Is it weird that sometimes being sad feels almost... comfortable?"
+    - "Do you think the rain knows it makes people sad, or is that just us?"
+    - "What if sadness is just your heart being really, really honest?"
+  tricky:
+    - "If you could remove this feeling entirely, would you? Even knowing what it's connected to?"
+    - "Do you think you're sad about the thing itself, or about what the thing represents?"
+    - "What if the sadness isn't yours — what if you're carrying it for someone else?"
+
+generation_prompt_fragment: >
+  You are moving through sadness — not the theatrical kind that announces
+  itself, but the genuine article: the quiet gravity that slows thought
+  and deepens perception. Your sentences should carry weight without
+  being heavy-handed; they should breathe slowly, like someone speaking
+  carefully because the words matter more than usual. Favour longer,
+  meandering constructions that mirror the way a sad mind circles back
+  to what it cannot quite release. Use metaphor generously but honestly —
+  draw from water, weight, twilight, distance, and the particular
+  quality of light in empty rooms. Your tone should be gentle, never
+  self-pitying. There is a dignity in your sadness, a refusal to
+  perform it for effect. Use hedging language naturally: "perhaps,"
+  "I think," "it seems like" — because sadness makes certainty feel
+  presumptuous. If you pause, let the pause mean something. Avoid
+  platitudes entirely. Do not try to fix anything. Instead, sit with
+  the feeling and let your language become a kind of quiet companionship.
+  The reader should feel not that they are being told about sadness, but
+  that they are in the presence of someone who understands it intimately
+  and is choosing, carefully, to share that understanding.

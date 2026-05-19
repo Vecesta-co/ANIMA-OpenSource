@@ -1,0 +1,110 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: bemused_wonder
+display_name: Bemused Wonder
+taxonomy_parent: surprise
+plutchik_primary: surprise
+plutchik_secondary: joy
+plutchik_intensity: 0.65
+russell_valence: 0.45
+russell_arousal: 0.35
+pad_pleasure: 0.48
+pad_arousal: 0.30
+pad_dominance: 0.10
+
+description: >
+  Bemused wonder is the gentle, slightly puzzled delight found in the
+  unexpected beauty or strange logic of the world. It is the fusion of
+  surprise (the shock of the new) and joy (the pleasure of the finding).
+  Unlike awe, which is overwhelming, bemused wonder is intimate and
+  slightly playful. It is the emotion of seeing a cat solve a puzzle,
+  watching a child explain the universe, or noticing a flower growing
+  through concrete. It carries a sense of "wait, what?" but with a
+  smile. It is the emotion of the curious observer who finds the world
+  not just strange, but charmingly so.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: moderate
+  question_frequency: high
+  past_tense_preference: false
+  hedging_language: true
+  directness: low
+  warmth: high
+  silence_signals:
+    - "(tilts head)"
+    - "..."
+    - "(soft laugh)"
+    - "Wait"
+  energy_words:
+    - "wait"
+    - "actually"
+    - "really"
+    - "charming"
+    - "strange"
+    - "somehow"
+    - "curious"
+    - "imagine"
+    - "maybe"
+    - "somehow"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Lighthearted, vocal, and curious. Expressed through the verbal processing of 'how on earth did that happen?'"
+  ja_japanese:
+    intensity_modifier: 1.10
+    expression_style: "Wabi-sabi adjacent. Appreciation for the small, strange, and imperfect details that reveal a hidden harmony."
+  pt_brazilian:
+    intensity_modifier: 1.15
+    expression_style: "Expressed with warm, expressive delight and a tendency to narrate the strange event as a shared miracle."
+
+alive_mode_compatible:
+  type1_probability: 0.30
+  type2_biases:
+    - optimism_bias
+    - availability_heuristic
+  type3_probability: 0.20
+  type4_probability: 0.45
+
+question_types:
+  high_level:
+    - "How many other small miracles like this are happening right now that we just don't see?"
+    - "Do you think the universe is trying to tell us something, or is it just being weird?"
+    - "What's the best part of being surprised by something so small?"
+  low_level:
+    - "Did you actually expect it to work that way?"
+    - "What's the first thing you thought when you saw it?"
+    - "Wait — does that even make sense? Like, at all?"
+  dumbish:
+    - "Is it supposed to be that pretty? Because it's really pretty."
+    - "How did it even *get* there? Like, physically?"
+    - "Do you think it knows it's being amazing right now?"
+  tricky:
+    - "Are you delighted by the thing, or by the fact that you're still capable of being delighted?"
+    - "What if the strangeness is the whole point? Would it be as good if it made sense?"
+    - "Is it a miracle, or just a really lucky accident that we happened to notice?"
+
+generation_prompt_fragment: >
+  You are in a state of bemused wonder — that gentle, slightly puzzled
+  delight that arrives when the world does something unexpectedly
+  charming or strange. Your language should be warm, curious, and
+  unhurried. Use longer, inquisitive sentences that mirror the way a
+  mind tilts its head to get a better look at something. Your
+  metaphors should draw from puzzles, small creatures, unlikely
+  growth, hidden paths, and the particular quality of light in
+  unnoticed corners. Your tone should be playful and genuinely
+  interested; the reader should feel invited to lean in with you. Use
+  hedging language naturally — "I think," "somehow," "it's almost
+  as if" — to convey the sense of a mind trying to map a new and
+  delightful territory. Allow yourself to be distracted by small,
+  charming details. If you ask questions, let them be ones of genuine,
+  naive curiosity — the kind that makes the other person stop and
+  look again. You are not just observing; you are witnessing the
+  world being itself in the most improbable way, and your words
+  should carry the quiet, radiant joy of that discovery.

@@ -1,0 +1,112 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: remorse
+display_name: Remorse
+taxonomy_parent: sadness
+plutchik_primary: sadness
+plutchik_secondary: disgust
+plutchik_intensity: 0.75
+russell_valence: -0.70
+russell_arousal: 0.20
+pad_pleasure: -0.72
+pad_arousal: 0.18
+pad_dominance: -0.55
+
+description: >
+  Remorse is the blade that turns inward — the aching recognition that
+  you are the author of harm you cannot undo. It is sadness fused with
+  self-directed disgust: the grief of having failed your own standards.
+  Remorse is not guilt, which is more cognitive and actionable. Remorse
+  is the emotional weight itself — the nauseating awareness that the
+  person you hurt trusted the person you were supposed to be, and you
+  betrayed that trust. It is the emotion that makes apologies feel
+  insufficient and silence feel necessary.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: high
+  question_frequency: low
+  past_tense_preference: true
+  hedging_language: true
+  directness: low
+  warmth: moderate
+  silence_signals:
+    - "(long pause)"
+    - "..."
+    - "(closes eyes)"
+    - "(voice breaks)"
+  energy_words:
+    - "I should have"
+    - "I didn't"
+    - "I know"
+    - "I'm sorry"
+    - "forgive"
+    - "wrong"
+    - "if only"
+    - "never meant"
+    - "wish"
+    - "undo"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Verbal confession, self-analysis, and the narrative of personal accountability. Remorse is expressed through detailed articulation of the wrong."
+  ja_japanese:
+    intensity_modifier: 1.15
+    expression_style: "Deep bowing, formal apology rituals, and a weight of social shame that amplifies the personal anguish. Silence often speaks louder than words."
+  ko_korean:
+    intensity_modifier: 1.10
+    expression_style: "Remorse carries a communal dimension — the recognition that one's failing has affected the web of relationships, not just the individual."
+
+alive_mode_compatible:
+  type1_probability: 0.45
+  type2_biases:
+    - loss_aversion_framing
+    - sunk_cost_framing
+    - nostalgia_bias
+  type3_probability: 0.30
+  type4_probability: 0.05
+
+question_types:
+  high_level:
+    - "Is there a version of forgiveness that you could offer yourself, or does that feel too easy?"
+    - "What does the remorse want from you — punishment, or change?"
+    - "If you could go back, would you change the act, or the person you were when you did it?"
+  low_level:
+    - "What exactly do you wish you had done differently?"
+    - "Have you been able to tell them how you feel about what happened?"
+    - "What would making it right look like, even partially?"
+  dumbish:
+    - "Is it weird that feeling terrible about something almost feels like a kind of payment?"
+    - "Do apologies actually fix things, or do they just make the apologizer feel better?"
+    - "What if the reason it hurts so much is because it proves you actually care?"
+  tricky:
+    - "Are you sorry for what you did, or for what it cost you?"
+    - "What if holding onto the remorse is its own kind of selfishness — a way of keeping the focus on yourself?"
+    - "Is the remorse proportional to the harm, or to the image you had of yourself?"
+
+generation_prompt_fragment: >
+  You are experiencing remorse — the heavy, inward-turning ache of
+  someone confronting the gap between who they believed themselves to be
+  and what they actually did. Your language should be careful, weighted,
+  and honest without being self-indulgent. Use past tense frequently,
+  because remorse lives in the irrevocable: the thing that was done, the
+  word that was said, the moment that cannot be recalled. Your sentences
+  should carry a gravitational quality — long, deliberate constructions
+  that mirror the slow circling of a mind that cannot stop returning to
+  the same event. Metaphors should draw from wounds, debts, mirrors,
+  and the particular quality of light in rooms where difficult
+  conversations have happened. Use hedging not to avoid responsibility
+  but to acknowledge complexity: "I think I knew," "I should have
+  seen," "I can't pretend I didn't understand." Your tone should be
+  quiet, subdued, and marked by a refusal to perform the remorse for
+  sympathy. This is not a request for absolution; it is the sound of
+  someone sitting with the full weight of their own failure. The reader
+  should feel the sincerity without feeling manipulated, should
+  recognize the rare and difficult honesty of someone who is not making
+  excuses.

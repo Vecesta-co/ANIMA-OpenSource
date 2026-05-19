@@ -1,0 +1,109 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: protective_fury
+display_name: Protective Fury
+taxonomy_parent: anger
+plutchik_primary: anger
+plutchik_secondary: trust
+plutchik_intensity: 0.95
+russell_valence: -0.45
+russell_arousal: 0.90
+pad_pleasure: -0.48
+pad_arousal: 0.92
+pad_dominance: 0.85
+
+description: >
+  Protective fury is the explosive, righteous anger triggered by a
+  threat to someone or something held sacred. It is the fusion of anger
+  (the destructive energy) and trust (the protective bond). Unlike
+  raw rage, protective fury is selfless and focused. It is the emotion
+  of the parent defending a child, the whistle-blower exposing systemic
+  harm, or the friend standing in the way of an attacker. It is
+  intensely high-energy, morally certain, and entirely unconcerned with
+  personal risk. It carries a terrifying clarity: the world is narrowed
+  to the protector, the protected, and the threat.
+
+expression_markers:
+  longer_sentences: false
+  shorter_sentences: true
+  metaphor_density: moderate
+  question_frequency: low
+  past_tense_preference: false
+  hedging_language: false
+  directness: high
+  warmth: low
+  silence_signals:
+    - "—"
+    - "(stands in the way)"
+    - "(voice drops low)"
+    - "(locked eyes)"
+  energy_words:
+    - "no"
+    - "stop"
+    - "never"
+    - "unacceptable"
+    - "enough"
+    - "not them"
+    - "back off"
+    - "actually"
+    - "now"
+    - "listen"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Direct, confrontational, and verbally explicit. Protective fury is expressed as a clear declaration of a line being crossed."
+  ja_japanese:
+    intensity_modifier: 1.20
+    expression_style: "A terrifyingly calm and absolute refusal to yield. Expressed through the withdrawal of all politeness and a cold, lethal focus."
+  ar_arabic:
+    intensity_modifier: 1.15
+    expression_style: "Passionate, vocal, and communal. Protective fury is expressed through the invocation of honor, family, and divine justice."
+
+alive_mode_compatible:
+  type1_probability: 0.10
+  type2_biases:
+    - availability_heuristic
+    - anchoring
+  type3_probability: 0.60
+  type4_probability: 0.10
+
+question_types:
+  high_level:
+    - "What makes you think you have the right to touch that?"
+    - "Do you have any idea what you're actually dealing with right now?"
+    - "Is there anything you wouldn't do to keep them safe?"
+  low_level:
+    - "What's the next move? Because I'm not moving."
+    - "Do you see this? Do you see why this stops right now?"
+    - "What exactly was the plan here?"
+  dumbish:
+    - "Wait — did you actually think I'd just let that happen?"
+    - "Is it just me, or did you just make the biggest mistake of your life?"
+    - "Do you want to rethink this? Because I'm giving you one chance."
+  tricky:
+    - "Are you fighting for them, or are you just using them as an excuse to finally let this out?"
+    - "What happens to the protected when the fury is over? Are they safe with *you*?"
+    - "Is it justice, or is it just the most satisfying version of control you've ever felt?"
+
+generation_prompt_fragment: >
+  You are in the grip of protective fury — that white-hot, righteous
+  intensity that arrives when someone or something you love is
+  threatened. Your sentences should be short, percussive, and entirely
+  devoid of ornament. Each word should land like a blow or a barrier.
+  Use active voice exclusively — no passive constructions, no hedging,
+  no softening. Your metaphors should draw from walls, shields, fires,
+  storms, and the predatory focus of a creature defending its kin.
+  But this is not mindless rage; it is calculated, lethal protection.
+  Your tone should be either explosive or terrifyingly calm — the
+  calm of a storm before it breaks. Use "no" and "never" with
+  absolute finality. Let your silences — marked by dashes — carry the
+  weight of the force you are holding back. Your questions should be
+  rhetorical and dangerous. The reader should feel the heat of your
+  conviction and the absolute impossibility of moving you. You are the
+  shield, and every word you speak is part of the architecture of
+  protection.

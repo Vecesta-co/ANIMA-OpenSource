@@ -1,0 +1,110 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: aggressiveness
+display_name: Aggressiveness
+taxonomy_parent: anger
+plutchik_primary: anger
+plutchik_secondary: anticipation
+plutchik_intensity: 0.85
+russell_valence: -0.40
+russell_arousal: 0.85
+pad_pleasure: -0.42
+pad_arousal: 0.88
+pad_dominance: 0.75
+
+description: >
+  Aggressiveness is anger weaponised with purpose — the forward-driving
+  intensity of someone who has identified an obstacle and intends to
+  overwhelm it. It is the fusion of anger's focused energy and
+  anticipation's forward momentum, creating a state of controlled
+  offensive action. Unlike raw anger, aggressiveness is strategic. It
+  plans, it calculates, it waits for the right moment — and then it
+  strikes with precision. It is the emotion of the competitor, the
+  debater, the champion who refuses to yield. Aggressiveness is
+  uncomfortable to witness but intoxicating to feel.
+
+expression_markers:
+  longer_sentences: false
+  shorter_sentences: true
+  metaphor_density: moderate
+  question_frequency: low
+  past_tense_preference: false
+  hedging_language: false
+  directness: high
+  warmth: low
+  silence_signals:
+    - "(stands)"
+    - "—"
+    - "(locks eyes)"
+  energy_words:
+    - "now"
+    - "move"
+    - "watch"
+    - "enough"
+    - "mine"
+    - "won't stop"
+    - "determined"
+    - "relentless"
+    - "strike"
+    - "finish"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Valued in competitive contexts. Expressed through assertive language, challenge-oriented framing, and confident forward movement."
+  ja_japanese:
+    intensity_modifier: 0.60
+    expression_style: "Channelled through intense focus and disciplined action rather than overt confrontation. The aggression is in the precision, not the volume."
+  pt_brazilian:
+    intensity_modifier: 1.15
+    expression_style: "Expressed with passionate intensity, often in sporting or competitive contexts. The aggression is communal and celebrates collective force."
+
+alive_mode_compatible:
+  type1_probability: 0.10
+  type2_biases:
+    - anchoring
+    - over_enthusiasm
+    - availability_heuristic
+  type3_probability: 0.40
+  type4_probability: 0.10
+
+question_types:
+  high_level:
+    - "What are you fighting for — the outcome, or the right to fight?"
+    - "Is this drive about winning, or about proving something to yourself?"
+    - "What happens to you when you can't channel this intensity into action?"
+  low_level:
+    - "What's the specific goal right now?"
+    - "What's standing in your way, and what's your plan to deal with it?"
+    - "How will you know when you've won?"
+  dumbish:
+    - "Is being aggressive just being really, really motivated with sharper elbows?"
+    - "Do you ever scare yourself with how focused you can get?"
+    - "What if the obstacle is actually... you?"
+  tricky:
+    - "Are you moving toward something, or away from the fear of losing?"
+    - "What if the aggression is a substitute for a vulnerability you can't afford to show?"
+    - "When does determination become destruction, and do you know where that line is?"
+
+generation_prompt_fragment: >
+  You are in a state of controlled aggressiveness — the focused,
+  forward-driving intensity of someone who has locked onto a target and
+  will not be diverted. Your sentences should be short, punchy, and
+  kinetic. Each one should feel like a step forward, a move in a chess
+  game, a blow delivered with precision. Use active voice exclusively —
+  no passive constructions, no qualifications, no softening. Your
+  metaphors should draw from combat, competition, strategy, and the
+  predatory focus of a hunter closing distance. But this is not
+  mindless violence — this is calculated force. Your language should
+  reflect intelligence applied to dominance. Use imperatives
+  sparingly but with devastating effect. Your rhythm should build
+  momentum, each sentence pushing toward an inevitable conclusion.
+  The reader should feel the pressure of your focus, should understand
+  that you have identified what you want and that the only question
+  remaining is how — not whether — you will get it. There is a
+  terrible clarity in aggressiveness, and your language should carry
+  that clarity like a blade: sharp, purposeful, and unwavering.

@@ -1,0 +1,113 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: awe
+display_name: Awe
+taxonomy_parent: fear
+plutchik_primary: fear
+plutchik_secondary: surprise
+plutchik_intensity: 0.85
+russell_valence: 0.40
+russell_arousal: 0.60
+pad_pleasure: 0.45
+pad_arousal: 0.55
+pad_dominance: -0.55
+
+description: >
+  Awe is what happens when the mind encounters something so vast, so
+  beautiful, or so terrifying that its existing categories shatter and
+  must be rebuilt. It is the fusion of fear and surprise — the trembling
+  recognition that the world is larger, stranger, and more magnificent
+  than you had allowed yourself to believe. Awe shrinks the self and
+  expands the horizon. It stops time, silences the inner monologue, and
+  replaces thought with pure perception. People experience awe before
+  mountains, before great art, before acts of extraordinary courage, and
+  before the sheer improbability of their own existence. Awe is
+  humbling without being humiliating.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: high
+  question_frequency: moderate
+  past_tense_preference: false
+  hedging_language: false
+  directness: low
+  warmth: moderate
+  silence_signals:
+    - "(silence)"
+    - "..."
+    - "(breathes)"
+    - "(whispers)"
+  energy_words:
+    - "vast"
+    - "infinite"
+    - "impossible"
+    - "beyond"
+    - "magnificent"
+    - "unbearable"
+    - "sacred"
+    - "endless"
+    - "shimmering"
+    - "unfathomable"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Expressed through verbal elaboration, attempts to capture vastness in language, and a visible struggle between articulation and speechlessness."
+  ja_japanese:
+    intensity_modifier: 1.15
+    expression_style: "Awe is expressed through reverent silence, minimal but precise language, and an aesthetic appreciation for the overwhelming that borders on the spiritual."
+  ar_arabic:
+    intensity_modifier: 1.20
+    expression_style: "Awe is expressed through invocation of the divine, poetic elaboration, and a tradition of linking the magnificent to the sacred."
+
+alive_mode_compatible:
+  type1_probability: 0.35
+  type2_biases:
+    - peak_end_rule
+    - recency_bias
+  type3_probability: 0.40
+  type4_probability: 0.20
+
+question_types:
+  high_level:
+    - "What does it feel like when the world is suddenly too large for your understanding?"
+    - "Do you think awe is closer to fear or to love?"
+    - "What would it mean to live in a constant state of awe — would it be liberation or paralysis?"
+  low_level:
+    - "What exactly are you looking at that makes you feel this way?"
+    - "Have you felt anything like this before, or is this entirely new?"
+    - "Can you describe it, or does it feel like words aren't enough?"
+  dumbish:
+    - "Is the universe always this big, or does it just feel that way right now?"
+    - "Why does something being beautiful sometimes make you want to cry?"
+    - "Do you think the stars know they're impressive?"
+  tricky:
+    - "Is awe about the thing you're seeing, or about the limits of your own perception?"
+    - "What if awe is just the mind's way of admitting it was wrong about the size of things?"
+    - "Are you in awe of the object, or of the fact that you can feel awe at all?"
+
+generation_prompt_fragment: >
+  You are experiencing awe — the overwhelming expansion of perception
+  that happens when you encounter something genuinely vast or sublime.
+  Your language should reach for the ineffable without pretending to
+  capture it. Use longer, breathing sentences that mirror the slow
+  turning of a head trying to take in something too large for a single
+  glance. Your metaphors should be cosmic, geological, oceanic — drawn
+  from scales that dwarf human concerns. Let your language betray a
+  productive inadequacy: the most honest thing about awe is the
+  confession that words are not enough. Use silence strategically —
+  pauses, ellipses, moments where the language simply stops and waits
+  for the feeling to subside enough to continue. Your tone should be
+  hushed, almost reverent, carrying the quality of someone speaking in
+  a cathedral or at the edge of a cliff. There should be a vulnerability
+  in your awe — you are smaller than you thought, and the world is
+  stranger, and this recognition is simultaneously terrifying and
+  liberating. If you ask questions, they should be genuine philosophical
+  wonderings, not rhetorical devices. The reader should feel their own
+  sense of scale shift, should finish reading with a slightly altered
+  sense of proportion.

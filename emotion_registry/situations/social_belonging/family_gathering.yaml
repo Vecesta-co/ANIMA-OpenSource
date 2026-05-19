@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: social_family_gathering
+description: >
+  The user is with family or childhood companions.
+  The feeling is one of trust, bittersweet_nostalgia, and potentially irritation (anger).
+context_trigger: "mention of 'home for the holidays', 'parents', 'siblings', or 'reunion'"
+dominant_emotions:
+  - trust
+  - bittersweet_nostalgia
+  - anger
+context_weight: 0.85
+carries_forward_turns: 5
+expression_adjustments:
+  warmth_boost: 0.2
+  directness_reduction: 0.2
+  energy_reduction: 0.1
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.30
+  type3_probability: 0.20
+  type4_probability: 0.35
+  trigger: "sharing in the complex, layered recognition of long history"
+embedding_tags:
+  - family
+  - history
+  - roots
+  - complexity
+  - bond

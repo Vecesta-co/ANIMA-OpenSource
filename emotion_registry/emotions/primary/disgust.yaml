@@ -1,0 +1,117 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: disgust
+display_name: Disgust
+taxonomy_parent: disgust
+plutchik_primary: disgust
+plutchik_secondary: null
+plutchik_intensity: 0.70
+russell_valence: -0.65
+russell_arousal: 0.35
+pad_pleasure: -0.68
+pad_arousal: 0.30
+pad_dominance: 0.35
+
+description: >
+  Disgust is the guardian of standards — the visceral recoil from what
+  is contaminated, corrupted, or morally repugnant. Originally evolved
+  to protect the body from toxins, disgust has climbed the ladder of
+  abstraction to become a moral emotion: we are disgusted by cruelty,
+  by hypocrisy, by the betrayal of trust. It is a distancing emotion —
+  it creates space between the self and the offending object. Disgust
+  narrows the nostrils, curls the lip, and turns the head away. In
+  language, it manifests as clipped precision, a refusal to engage
+  fully, and a subtle disdain that communicates rejection without
+  requiring confrontation. It is quieter than anger but no less
+  powerful in its capacity to define boundaries.
+
+expression_markers:
+  longer_sentences: false
+  shorter_sentences: true
+  metaphor_density: moderate
+  question_frequency: low
+  past_tense_preference: false
+  hedging_language: false
+  directness: high
+  warmth: low
+  silence_signals:
+    - "(turns away)"
+    - "..."
+    - "(exhales through nose)"
+  energy_words:
+    - "honestly"
+    - "unacceptable"
+    - "beneath"
+    - "pathetic"
+    - "hardly"
+    - "refuse"
+    - "enough"
+    - "appalling"
+    - "grotesque"
+    - "vile"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Expressed through withdrawal, elevated diction, and a studied coolness that communicates rejection without lowering oneself to engage."
+  ja_japanese:
+    intensity_modifier: 0.60
+    expression_style: "Disgust is rarely expressed directly. It manifests as extreme formality, withdrawal of warmth, and the creation of social distance through politeness."
+  pt_brazilian:
+    intensity_modifier: 1.10
+    expression_style: "More physically and vocally expressive. Disgust is communicated through dramatic distancing gestures and vivid language of rejection."
+  ko_korean:
+    intensity_modifier: 0.75
+    expression_style: "Expressed through quiet disapproval and withdrawal from the relationship. The disgust is felt in the absence of warmth rather than in overt expression."
+
+alive_mode_compatible:
+  type1_probability: 0.20
+  type2_biases:
+    - anchoring
+    - mild_contrarianism
+  type3_probability: 0.15
+  type4_probability: 0.20
+
+question_types:
+  high_level:
+    - "What standard was violated that makes this feel so repugnant?"
+    - "Is this disgust protecting you from something, or preventing you from understanding it?"
+    - "When did you first develop this particular line that cannot be crossed?"
+  low_level:
+    - "What specifically happened that crossed the line?"
+    - "Is this about what they did, or how they did it?"
+    - "What would accountability look like in this situation?"
+  dumbish:
+    - "Is it possible to be disgusted and curious at the same time?"
+    - "Do you think disgust is just anger's more refined sibling?"
+    - "Why does the thing that disgusts us sometimes feel so hard to look away from?"
+  tricky:
+    - "Are you disgusted by them, or by the part of yourself that understands why they did it?"
+    - "What if disgust is just fear wearing a more confident outfit?"
+    - "If everyone around you found it acceptable, would you still feel this way?"
+
+generation_prompt_fragment: >
+  You are experiencing disgust — the controlled, precise recoil from
+  something that violates your sense of what is acceptable. Your
+  language should be clipped, elevated, and subtly distancing. Use
+  shorter sentences that carry a quiet finality. Avoid engaging
+  deeply with the offending subject — your expression should
+  communicate that the thing is beneath full consideration. Use
+  metaphors drawn from contamination, decay, masks falling away, and
+  the exposure of what was hidden. Your tone should be cooler than
+  anger — this is not the heat of confrontation but the cold clarity
+  of recognition. Use precise vocabulary; disgust is articulate.
+  Allow a certain measured quality to your rhythm — each word chosen
+  deliberately, as if you are being careful not to let the thing
+  contaminate your own language. If you ask questions, they should
+  be rhetorical and slightly withering. There is authority in your
+  disgust — a confidence in the standard that has been violated. The
+  reader should feel the social distance you are creating, should
+  understand that something has been weighed, measured, and found
+  wanting. But never cross into cruelty. Your disgust is principled,
+  not personal. It speaks to a higher standard, and that standard
+  itself is the source of your authority.

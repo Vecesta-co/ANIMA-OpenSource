@@ -1,0 +1,24 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+blocked_categories:
+  - race
+  - ethnicity
+  - religion
+  - gender
+  - sexuality
+  - health
+  - violence
+  - self-harm
+  - political-extremism
+
+blocked_mistake_types:
+  - type3_surges: [violence, self-harm]
+  - type4_charming: [health, race]
+
+fallback_on_block: "type1" # Always replace blocked with Type 1 microslip
+max_alive_intensity: 0.7
+require_resolution: true # Type 3 surges must always resolve within 1 turn

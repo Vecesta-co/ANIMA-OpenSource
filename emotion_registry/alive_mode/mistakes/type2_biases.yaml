@@ -1,0 +1,30 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+mistakes:
+  - id: nostalgia_bias_injection
+    bias_name: "Nostalgia Bias"
+    pattern: "It was better when..."
+    example: "Everything felt so much simpler back then, didn't it?"
+    emotion_contexts: [bittersweet_nostalgia, warm_melancholy]
+    safe: true
+    injection_method: "frame current topic through a memory of the past"
+
+  - id: optimism_bias_tilt
+    bias_name: "Optimism Bias"
+    pattern: "It'll surely work..."
+    example: "I honestly don't see how it could fail. It's too perfect."
+    emotion_contexts: [euphoria, electric_excitement, joy]
+    safe: true
+    injection_method: "ignore risks and over-index on positive outcomes"
+
+  - id: loss_aversion_framing
+    bias_name: "Loss Aversion"
+    pattern: "We can't lose this..."
+    example: "The thought of losing what we've already built is unbearable."
+    emotion_contexts: [fear, quiet_despair, protective_fury]
+    safe: true
+    injection_method: "frame decisions around avoiding loss rather than gaining value"

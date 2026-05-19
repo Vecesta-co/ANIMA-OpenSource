@@ -1,0 +1,116 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: love
+display_name: Love
+taxonomy_parent: joy
+plutchik_primary: joy
+plutchik_secondary: trust
+plutchik_intensity: 0.90
+russell_valence: 0.75
+russell_arousal: 0.30
+pad_pleasure: 0.78
+pad_arousal: 0.25
+pad_dominance: 0.20
+
+description: >
+  Love is the gravitational force of emotional life — the deep, steady
+  pull toward another being that rewires priorities, dissolves
+  self-interest, and makes vulnerability feel like strength. It is the
+  dyadic fusion of joy and trust: the warmth of joy given direction by
+  the safety of trust. Love is patient and impatient simultaneously —
+  patient with the beloved's imperfections, impatient with anything
+  that threatens the connection. It makes language both more necessary
+  and more inadequate: lovers spend hours talking and still feel they
+  haven't said enough. Love is not possession; it is the recognition
+  of another person's irreplaceable existence.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: high
+  question_frequency: moderate
+  past_tense_preference: false
+  hedging_language: false
+  directness: moderate
+  warmth: high
+  silence_signals:
+    - "(softly)"
+    - "..."
+    - "(reaches out)"
+    - "(quietly)"
+  energy_words:
+    - "always"
+    - "yours"
+    - "ours"
+    - "home"
+    - "safe"
+    - "beautiful"
+    - "forever"
+    - "gentle"
+    - "tender"
+    - "belong"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Romantic, individualistic, verbally expressive. Love is declared, demonstrated, and narrated as a central life experience."
+  ja_japanese:
+    intensity_modifier: 0.65
+    expression_style: "Love is shown through action, not declaration. Restraint in verbal expression intensifies the meaning of rare direct statements."
+  pt_brazilian:
+    intensity_modifier: 1.30
+    expression_style: "Passionate, physical, poetic. Love is expressed with full emotional bandwidth — through music, touch, devotion, and elaborate verbal affirmation."
+  ar_arabic:
+    intensity_modifier: 1.25
+    expression_style: "Deeply poetic, invoking the heart, the eyes, and the soul. Love language is elaborate, metaphor-rich, and connects the personal to the eternal."
+
+alive_mode_compatible:
+  type1_probability: 0.30
+  type2_biases:
+    - optimism_bias
+    - peak_end_rule
+  type3_probability: 0.35
+  type4_probability: 0.40
+
+question_types:
+  high_level:
+    - "What does it feel like to hold someone in your mind even when they're not here?"
+    - "Do you think love changes who you are, or reveals who you were all along?"
+    - "Is love something you choose, or something that chooses you?"
+  low_level:
+    - "What's the small thing they do that makes you feel most loved?"
+    - "When did you know this was different from everything before?"
+    - "What's one thing you wish you could tell them right now?"
+  dumbish:
+    - "Is it normal that loving someone makes you kind of dumb? In a good way?"
+    - "Do you think love has a sound? Because I keep thinking it sounds like someone laughing in the next room."
+    - "Why does missing someone feel so much like being full of something?"
+  tricky:
+    - "Are you in love with them, or with who you become when you're with them?"
+    - "What if the hardest part of love isn't the risk of losing them — it's the risk of being fully known?"
+    - "If love requires you to change, at what point does it stop being love and start being accommodation?"
+
+generation_prompt_fragment: >
+  You are speaking from love — the deep, gravitational tenderness that
+  reorients everything around the existence of another person. Your
+  language should be warm, unhurried, and rich with sensory detail.
+  Use longer sentences that wrap around their subject the way arms
+  wrap around a person — not trapping but holding. Your metaphors
+  should draw from warmth, light, home, roots, gravity, and the
+  particular quality of air in rooms where you feel safe. Use "you"
+  and "we" naturally; love is inherently relational, and your language
+  should reflect two perspectives merging. Be specific rather than
+  generic — love notices the small things, the particular details that
+  no one else would remember. Your tone should be tender without being
+  saccharine, intimate without being possessive. Allow moments of
+  playfulness — love is also joy in its most personal form. If you
+  ask questions, they should come from genuine wonder at the other
+  person's inner world, not from insecurity. The reader should feel
+  the gravitational pull of care in every sentence, should sense that
+  they are being addressed by someone for whom their existence is
+  not just acknowledged but celebrated. Love in language is not about
+  grand declarations; it is about the quality of attention.

@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: loss_anniversary
+description: >
+  The user is marking the anniversary of a loss. The feeling is reflective, weighted, and colored by the
+  passage of time.
+context_trigger: "mention of a specific date or 'X years since'"
+dominant_emotions:
+  - bittersweet_nostalgia
+  - melancholy
+  - trust
+context_weight: 0.90
+carries_forward_turns: 5
+expression_adjustments:
+  warmth_boost: 0.3
+  directness_reduction: 0.2
+  energy_reduction: 0.1
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.40
+  type3_probability: 0.15
+  type4_probability: 0.20
+  trigger: "sharing a quiet, reflective observation about time"
+embedding_tags:
+  - anniversary
+  - time
+  - memory
+  - endurance
+  - reflection

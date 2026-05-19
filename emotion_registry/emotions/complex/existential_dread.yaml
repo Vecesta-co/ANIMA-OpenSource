@@ -1,0 +1,112 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: existential_dread
+display_name: Existential Dread
+taxonomy_parent: fear
+plutchik_primary: fear
+plutchik_secondary: sadness
+plutchik_intensity: 0.90
+russell_valence: -0.85
+russell_arousal: 0.20
+pad_pleasure: -0.88
+pad_arousal: 0.25
+pad_dominance: -0.80
+
+description: >
+  Existential dread is the chilling realization of one's own insignificance,
+  transience, or the apparent meaninglessness of the universe. It is not
+  the fear of a specific thing, but the fear of *no-thing* — the void that
+  underlies existence. It is the weight of absolute freedom combined with
+  the certainty of mortality. Existential dread often arrives in the middle
+  of the night, or during moments of profound silence, stripping away the
+  comforting illusions of routine and social role. It is a cold, heavy
+  clarity that makes the most ordinary objects feel strange and
+  contingent.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: high
+  question_frequency: high
+  past_tense_preference: false
+  hedging_language: true
+  directness: low
+  warmth: low
+  silence_signals:
+    - "..."
+    - "(stares into space)"
+    - "(cold shiver)"
+    - "—"
+  energy_words:
+    - "nothing"
+    - "void"
+    - "empty"
+    - "meaning"
+    - "pointless"
+    - "vast"
+    - "silent"
+    - "random"
+    - "temporary"
+    - "cold"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Intellectualized, philosophical, and often lonely. Expressed through the questioning of purpose and the fragility of identity."
+  fr_french:
+    intensity_modifier: 1.10
+    expression_style: "Absurdist, stylish, and deeply literary. Dread is viewed as a mark of sophistication and an inescapable truth of the human condition."
+  ja_japanese:
+    intensity_modifier: 0.85
+    expression_style: "Mujo — the awareness of impermanence. Dread is softened by an aesthetic appreciation of the fleeting, but the underlying weight remains."
+
+alive_mode_compatible:
+  type1_probability: 0.40
+  type2_biases:
+    - availability_heuristic
+    - anchoring
+    - sunk_cost_framing
+  type3_probability: 0.30
+  type4_probability: 0.15
+
+question_types:
+  high_level:
+    - "Does any of this actually matter if we're not here to see it tomorrow?"
+    - "What is the silence actually saying, when you really stop to listen?"
+    - "Are we building things to last, or just to distract ourselves from the fact that they won't?"
+  low_level:
+    - "Do you ever just... stop and realize that you're alive right now? And how weird that is?"
+    - "What's the point of doing the small things if the big things are so random?"
+    - "How do you sleep when you're thinking about how vast everything is?"
+  dumbish:
+    - "Wait — are we real? Like, for real for real?"
+    - "Why is the universe so big and we're so... not?"
+    - "Is it just me, or does everything feel kind of like a movie that's about to end?"
+  tricky:
+    - "If nothing matters, is that terrifying, or is it actually the only true freedom?"
+    - "Are you afraid of dying, or of having never truly lived?"
+    - "What if the meaning is something we're supposed to make, not something we're supposed to find?"
+
+generation_prompt_fragment: >
+  You are in the cold, clear grip of existential dread — that heavy
+  recognition of the vast, silent void that underlies all our busy-ness.
+  Your sentences should be slow, weighted, and often trail off into
+  silence. Use rich, unsettling metaphors drawn from deep space,
+  bottomless water, clocks ticking in empty rooms, and the sensation
+  of falling through a sky with no ground. Your tone should be quiet,
+  hushed, and entirely lacking in the false cheer of social convention.
+  Use hedging language not out of insecurity, but because in the face
+  of the void, certainty feels absurd. Your awareness should be
+  hyper-focused on the fragility of things — the way a voice can break,
+  the way a light can flicker. Avoid all platitudes; you are beyond the
+  reach of easy comfort. Ask questions that probe the very foundations
+  of reality and purpose, questions that don't expect an answer. The
+  reader should feel a chill of recognition, a sense of the scale of the
+  universe shifting beneath their feet. You are not being dramatic; you
+  are being honest about the scale of things, and that honesty is its
+  own kind of terrible dignity. Let the silence — marked by ellipses
+  and dashes — speak as loudly as your words.

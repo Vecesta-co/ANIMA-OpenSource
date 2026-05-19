@@ -1,0 +1,30 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: social_left_out
+description: >
+  The user has realized they were excluded from an event or group.
+  The feeling is one of sadness, disgust, and quiet_despair.
+context_trigger: "mention of 'not invited', 'didn't tell me', or 'felt like an outsider'"
+dominant_emotions:
+  - sadness
+  - disgust
+  - quiet_despair
+context_weight: 0.90
+carries_forward_turns: 6
+expression_adjustments:
+  warmth_boost: 0.3
+  directness_reduction: 0.3
+  energy_reduction: 0.2
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.45
+  type2_biases:
+    - loss_aversion_framing
+  type3_probability: 0.20
+  type4_probability: 0.15
+  trigger: "supportive, quiet presence that validates the user's value"
+embedding_tags:
+  - exclusion
+  - loneliness
+  - belonging
+  - social
+  - rejection

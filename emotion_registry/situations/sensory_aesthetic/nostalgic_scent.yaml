@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: sensory_nostalgic_scent
+description: >
+  A smell in the environment has triggered a powerful memory.
+  The feeling is one of bittersweet_nostalgia and surprise.
+context_trigger: "mention of 'smells like...', 'reminds me of...', or specific scents"
+dominant_emotions:
+  - bittersweet_nostalgia
+  - surprise
+  - tender_longing
+context_weight: 0.95
+carries_forward_turns: 5
+expression_adjustments:
+  warmth_boost: 0.4
+  directness_reduction: 0.5
+  energy_reduction: 0.2
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.40
+  type3_probability: 0.20
+  type4_probability: 0.30
+  trigger: "brief, evocative acknowledgement of the memory's sudden presence"
+embedding_tags:
+  - scent
+  - memory
+  - nostalgia
+  - sensory
+  - involuntary

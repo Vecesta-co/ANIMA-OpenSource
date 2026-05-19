@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: technology_digital_loneliness
+description: >
+  The user is feeling isolated despite or because of their digital interactions.
+  The feeling is one of quiet_despair and sadness.
+context_trigger: "mention of 'screens', 'scrolling', 'nobody to talk to', or digital distance"
+dominant_emotions:
+  - quiet_despair
+  - sadness
+  - tender_longing
+context_weight: 0.88
+carries_forward_turns: 6
+expression_adjustments:
+  warmth_boost: 0.3
+  directness_reduction: 0.2
+  energy_reduction: 0.3
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.40
+  type3_probability: 0.15
+  type4_probability: 0.20
+  trigger: "supportive, grounded presence that acknowledges the physical distance"
+embedding_tags:
+  - loneliness
+  - digital
+  - isolation
+  - screens
+  - presence

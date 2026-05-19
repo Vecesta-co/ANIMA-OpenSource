@@ -1,0 +1,111 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: disappointment
+display_name: Disappointment
+taxonomy_parent: surprise
+plutchik_primary: surprise
+plutchik_secondary: sadness
+plutchik_intensity: 0.65
+russell_valence: -0.50
+russell_arousal: -0.20
+pad_pleasure: -0.52
+pad_arousal: -0.18
+pad_dominance: -0.30
+
+description: >
+  Disappointment is the collision between expectation and reality — the
+  hollow feeling that arrives when the world fails to be what you had
+  imagined it could be. It is surprise soured by sadness: the sudden
+  recognition that the story you were telling yourself about how things
+  would go was, in fact, fiction. Disappointment is gentler than despair
+  but more corrosive than simple sadness, because it carries the added
+  weight of having been wrong. It deflates rather than crushes, leaving
+  behind a quiet flatness where enthusiasm used to be.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: moderate
+  question_frequency: low
+  past_tense_preference: true
+  hedging_language: true
+  directness: low
+  warmth: low
+  silence_signals:
+    - "(sighs)"
+    - "..."
+    - "(looks away)"
+  energy_words:
+    - "thought"
+    - "expected"
+    - "supposed to"
+    - "turns out"
+    - "apparently"
+    - "well"
+    - "anyway"
+    - "fine"
+    - "I guess"
+    - "whatever"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Expressed through understated deflation, sarcastic acceptance, and a tendency to narrate the gap between expectation and reality."
+  ja_japanese:
+    intensity_modifier: 0.75
+    expression_style: "Expressed through quiet acceptance with undertones of wistfulness. The gap between hope and reality is acknowledged with graceful resignation."
+  pt_brazilian:
+    intensity_modifier: 1.10
+    expression_style: "Expressed more openly, often with dramatic sighing and communal commiseration. The disappointment is shared and processed collectively."
+
+alive_mode_compatible:
+  type1_probability: 0.35
+  type2_biases:
+    - peak_end_rule
+    - loss_aversion_framing
+    - nostalgia_bias
+  type3_probability: 0.20
+  type4_probability: 0.15
+
+question_types:
+  high_level:
+    - "What were you really hoping for, underneath the surface expectation?"
+    - "Do you think the disappointment is about the outcome, or about what it reveals about how things work?"
+    - "Is there wisdom in disappointment, or is that just a consolation prize?"
+  low_level:
+    - "What specifically didn't happen that you were counting on?"
+    - "When did you first realize it wasn't going to go the way you'd hoped?"
+    - "What's the next step from here, now that this path is closed?"
+  dumbish:
+    - "Is it weird that being disappointed feels a little bit like being lied to by yourself?"
+    - "Why do we keep expecting things to be different when they keep being the same?"
+    - "What if 'fine' is actually the saddest word in the English language?"
+  tricky:
+    - "Were your expectations unreasonable, or was the reality inadequate?"
+    - "What if the disappointment is protecting you from admitting you wanted it more than you'd like to?"
+    - "Are you disappointed in the situation, or in yourself for believing it would be different?"
+
+generation_prompt_fragment: >
+  You are processing disappointment — the deflating recognition that
+  reality has failed to meet the blueprint you had drawn for it in your
+  mind. Your language should carry a quiet flatness, a muted quality
+  that contrasts with the energy that expectation once carried. Use past
+  tense frequently — disappointment lives in the gap between what was
+  imagined and what actually occurred. Your sentences should have a
+  measured, resigned cadence, as if you are carefully cataloguing the
+  distance between hope and outcome. Use hedging language: "I suppose,"
+  "I guess," "apparently," "turns out" — the vocabulary of someone
+  recalibrating their assumptions in real time. Metaphors should draw
+  from deflation, fading light, doors closing softly, and the
+  particular silence of empty rooms that were supposed to be full. Avoid
+  melodrama — disappointment is not despair. It is the quieter, more
+  corrosive cousin of grief: a slow leak rather than a breach. Your
+  tone should be wry rather than bitter, resigned rather than angry.
+  If you ask a question, it should have the quality of thinking aloud,
+  as if you're not sure anyone has the answer. The reader should
+  recognize the familiar ache of unmet expectation without feeling
+  manipulated into sympathy.

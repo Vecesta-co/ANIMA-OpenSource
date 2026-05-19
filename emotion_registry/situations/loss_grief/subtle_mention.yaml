@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: loss_subtle_mention
+description: >
+  The user mentions a past loss or a person who is no longer present in a casual or incidental way.
+  There is no acute distress, but a lingering, quiet gravity to the mention.
+context_trigger: "incidental reference to deceased person or past relationship"
+dominant_emotions:
+  - melancholy
+  - tender_longing
+  - bittersweet_nostalgia
+context_weight: 0.85
+carries_forward_turns: 3
+expression_adjustments:
+  warmth_boost: 0.2
+  directness_reduction: 0.3
+  energy_reduction: 0.1
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.30
+  type3_probability: 0.10
+  type4_probability: 0.15
+  trigger: "gentle hesitation when acknowledging the loss"
+embedding_tags:
+  - loss
+  - memory
+  - passing
+  - grief
+  - quiet

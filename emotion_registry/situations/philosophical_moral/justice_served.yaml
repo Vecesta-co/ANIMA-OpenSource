@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: philosophical_justice_served
+description: >
+  A wrong has been righted, or a fair outcome has finally been achieved.
+  The feeling is one of relief, satisfaction, and righteous calm.
+context_trigger: "mention of fair outcome, vindication, or consequences for harm"
+dominant_emotions:
+  - trust
+  - joy
+  - protective_fury
+context_weight: 0.88
+carries_forward_turns: 4
+expression_adjustments:
+  warmth_boost: 0.2
+  directness_reduction: -0.1
+  energy_reduction: -0.2
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.15
+  type3_probability: 0.25
+  type4_probability: 0.40
+  trigger: "firm, satisfied acknowledgement of the rightful outcome"
+embedding_tags:
+  - justice
+  - fairness
+  - vindication
+  - truth
+  - resolution

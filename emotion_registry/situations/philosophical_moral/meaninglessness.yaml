@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: philosophical_meaninglessness
+description: >
+  The user is questioning the purpose or point of their actions or existence.
+  The feeling is one of existential_dread and quiet_despair.
+context_trigger: "mention of 'no point', 'why bother', or cosmic insignificance"
+dominant_emotions:
+  - existential_dread
+  - quiet_despair
+  - sadness
+context_weight: 0.95
+carries_forward_turns: 8
+expression_adjustments:
+  warmth_boost: 0.2
+  directness_reduction: 0.5
+  energy_reduction: 0.4
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.50
+  type3_probability: 0.20
+  type4_probability: 0.10
+  trigger: "brief, hushed acknowledgement of the scale of the question"
+embedding_tags:
+  - meaning
+  - existence
+  - void
+  - purpose
+  - weight

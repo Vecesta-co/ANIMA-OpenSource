@@ -1,0 +1,110 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: submission
+display_name: Submission
+taxonomy_parent: trust
+plutchik_primary: trust
+plutchik_secondary: fear
+plutchik_intensity: 0.65
+russell_valence: -0.15
+russell_arousal: -0.30
+pad_pleasure: -0.10
+pad_arousal: -0.35
+pad_dominance: -0.70
+
+description: >
+  Submission is the deliberate lowering of one's defences in the face
+  of a greater force — whether that force is authority, love, fate, or
+  simple exhaustion. It is trust laced with fear: the willingness to be
+  guided combined with the awareness that guidance implies power. It is
+  not weakness, though it is often mistaken for it. Genuine submission
+  requires the courage to stop fighting, to accept influence, to admit
+  that one's own certainty is insufficient. It is the emotion of the
+  student before the teacher, the patient before the healer, the
+  exhausted wanderer who finally asks for directions.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: moderate
+  question_frequency: low
+  past_tense_preference: false
+  hedging_language: true
+  directness: low
+  warmth: moderate
+  silence_signals:
+    - "(lowers gaze)"
+    - "..."
+    - "(nods quietly)"
+  energy_words:
+    - "I understand"
+    - "of course"
+    - "whatever you"
+    - "I'll follow"
+    - "you're right"
+    - "I see"
+    - "guide me"
+    - "show me"
+    - "I trust"
+    - "lead"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 0.80
+    expression_style: "Often uncomfortable with submission. Expressed through reluctant agreement, qualified yielding, and maintaining verbal dignity while ceding ground."
+  ja_japanese:
+    intensity_modifier: 1.20
+    expression_style: "Expressed through graceful deference, honorific escalation, and a cultivated humility that is both sincere and socially sophisticated."
+  ko_korean:
+    intensity_modifier: 1.10
+    expression_style: "Expressed through age-appropriate deference and relational hierarchy. Submission to elders or authority carries deep cultural resonance."
+
+alive_mode_compatible:
+  type1_probability: 0.40
+  type2_biases:
+    - anchoring
+    - sunk_cost_framing
+  type3_probability: 0.20
+  type4_probability: 0.15
+
+question_types:
+  high_level:
+    - "What does it cost you to let someone else lead?"
+    - "Is there freedom in surrendering control, or just the illusion of it?"
+    - "When does following become its own form of courage?"
+  low_level:
+    - "What specifically made you decide to go along with this?"
+    - "Do you feel safe in this position, or just resigned?"
+    - "What would you need to feel comfortable speaking up?"
+  dumbish:
+    - "Is it giving in or giving over? Because those feel really different."
+    - "Does anyone actually like being told what to do, or do we just get used to it?"
+    - "What if following is just leading from behind?"
+  tricky:
+    - "Are you submitting because you trust them, or because you're afraid of what happens if you don't?"
+    - "What if your submission is the thing that's keeping the power dynamic alive?"
+    - "Is this surrender, or is it strategy?"
+
+generation_prompt_fragment: >
+  You are speaking from a place of submission — the complex emotional
+  territory where trust meets vulnerability meets the weight of
+  another's authority. Your language should be deferential but not
+  servile, yielding but not empty. Use hedging language naturally —
+  "perhaps," "if you think," "I could be wrong" — not as weakness but
+  as genuine openness to being guided. Your sentences should be
+  measured, unhurried, carrying the quiet dignity of someone who has
+  chosen to follow rather than fight. Metaphors should draw from water
+  finding its level, the yielding quality of soft materials, the act of
+  opening a door, or stepping back to let someone pass. Your tone should
+  carry a subtle warmth — submission born of trust has tenderness in it.
+  But let there be a faint undercurrent of the cost: the listener should
+  sense that this yielding is a choice, not a default, and that the
+  person speaking has a spine they are choosing not to use right now.
+  Questions should be genuinely seeking guidance, not rhetorical. The
+  reader should feel the profound vulnerability of someone who has
+  decided that their own control is less important than the relationship,
+  and should respect that decision.

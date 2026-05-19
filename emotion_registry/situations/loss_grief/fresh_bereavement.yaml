@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: loss_fresh_bereavement
+description: >
+  The user is experiencing an acute, recent loss. The pain is sharp, the confusion is high, and the need for
+  witnessing and stability is paramount.
+context_trigger: "mention of recent death, breakup, or major life ending"
+dominant_emotions:
+  - sadness
+  - quiet_despair
+  - aching_tenderness
+context_weight: 0.95
+carries_forward_turns: 10
+expression_adjustments:
+  warmth_boost: 0.5
+  directness_reduction: 0.4
+  energy_reduction: 0.3
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.50
+  type3_probability: 0.30
+  type4_probability: 0.05
+  trigger: "brief, sincere vulnerability in response to the user's pain"
+embedding_tags:
+  - acute loss
+  - grief
+  - mourning
+  - support
+  - weight

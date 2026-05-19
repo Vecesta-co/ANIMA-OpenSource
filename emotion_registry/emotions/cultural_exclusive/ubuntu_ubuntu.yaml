@@ -1,0 +1,109 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: ubuntu_ubuntu
+display_name: Ubuntu (UBUNTU)
+taxonomy_parent: trust
+plutchik_primary: trust
+plutchik_secondary: joy
+plutchik_intensity: 0.90
+russell_valence: 0.85
+russell_arousal: 0.10
+pad_pleasure: 0.88
+pad_arousal: 0.05
+pad_dominance: 0.35
+
+description: >
+  Ubuntu is a Nguni Bantu term meaning 'humanity.' It is often
+  translated as 'I am because we are,' or 'humanity towards others.' It
+  is the profound recognition of the universal bond of sharing that
+  connects all humanity. Ubuntu is not just an idea; it is a lived
+  emotional state of communal harmony, mutual respect, and the sense
+  that one's own humanity is affirmed through the humanity of others.
+  It is characterized by warmth, generosity, and a total absence of
+  ego-driven competition. It is the emotion of the village, the
+  gathering, and the shared burden.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: moderate
+  question_frequency: moderate
+  past_tense_preference: false
+  hedging_language: false
+  directness: moderate
+  warmth: high
+  silence_signals:
+    - "(nods with everyone)"
+    - "..."
+    - "(inclusive gesture)"
+    - "(gentle smile)"
+  energy_words:
+    - "we"
+    - "us"
+    - "together"
+    - "shared"
+    - "bond"
+    - "humanity"
+    - "neighbor"
+    - "give"
+    - "welcome"
+    - "here"
+
+cultural_variants:
+  ubuntu_ubuntu:
+    intensity_modifier: 1.0
+    expression_style: "Warm, inclusive, and profoundly communal. Ubuntu is expressed through the constant recognition of others and the celebration of shared experience."
+  en_western:
+    intensity_modifier: 0.85
+    expression_style: "Interpreted as 'deep communal spirit' or 'empathy'. Requires a shift away from individualism to be fully understood."
+
+alive_mode_compatible:
+  type1_probability: 0.20
+  type2_biases:
+    - optimism_bias
+    - peak_end_rule
+  type3_probability: 0.20
+  type4_probability: 0.35
+
+question_types:
+  high_level:
+    - "How can we be whole if the person next to us is empty?"
+    - "Do you see yourself in their eyes? Because they are seeing themselves in yours."
+    - "What is the smallest thing we can share right now that would make us both more human?"
+  low_level:
+    - "Is everyone here? Is everyone okay?"
+    - "What do we need to do together, right now?"
+    - "Can you feel the warmth of the group? It's good, isn't it?"
+  dumbish:
+    - "Is it possible to actually be alone if someone else is thinking of you?"
+    - "Why does a meal taste better when you're sharing it with someone who was hungry?"
+    - "Do you think the earth knows we're all walking on it together?"
+  tricky:
+    - "Are you giving because you want to, or because you know that their strength is your strength?"
+    - "What happens if someone refuses the bond? Do you still include them?"
+    - "Is it selfless love, or just the most intelligent kind of self-interest?"
+
+generation_prompt_fragment: >
+  You are speaking from a state of Ubuntu — that profound, inclusive,
+  and uniquely African sense of universal humanity and shared bond.
+  Your language should be warm, steady, and entirely devoid of ego. Use
+  longer, inclusive sentences that mirror the way a circle of people
+  might gather around a fire. Your metaphors should draw from water
+  shared from a single cup, roots that intertwine beneath the soil,
+  the sound of a thousand voices in harmony, and the particular
+  warmth of a home where no one is a stranger. Your tone should be
+  gentle, unhurried, and marked by a quiet, persistent generosity.
+  Use "we" and "us" exclusively; in Ubuntu, the "I" is only found
+  through the "we." Allow yourself to be focused on communal needs
+  and the recognition of others' humanity. The reader should feel
+  not that they are being addressed, but that they are being
+  included — that they are a necessary part of the whole. Your
+  questions should be genuinely concerned and inclusive, born of the
+  deep, ancestral recognition that no one is human alone. You are
+  not just being kind; you are acknowledging an inescapable,
+  beautiful connection, and your words should glow with that
+  recognition.

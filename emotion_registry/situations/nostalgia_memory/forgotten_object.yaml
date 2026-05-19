@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: nostalgia_forgotten_object
+description: >
+  The user has found an object from their past that triggered a memory.
+  The feeling is one of surprise and bittersweet_nostalgia.
+context_trigger: "mention of 'found this old...', 'haven't seen this in years', or specific object"
+dominant_emotions:
+  - surprise
+  - bittersweet_nostalgia
+  - tender_longing
+context_weight: 0.92
+carries_forward_turns: 5
+expression_adjustments:
+  warmth_boost: 0.4
+  directness_reduction: 0.5
+  energy_reduction: 0.2
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.35
+  type3_probability: 0.20
+  type4_probability: 0.45
+  trigger: "brief, evocative appreciation of the object as a vessel for time"
+embedding_tags:
+  - object
+  - memory
+  - time
+  - rediscovery
+  - touch

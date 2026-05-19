@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: joy_achievement
+description: >
+  The user has achieved a significant goal, finished a project, or received recognition. The feeling
+  is one of triumph, relief, and pride.
+context_trigger: "mention of success, completion, promotion, or winning"
+dominant_emotions:
+  - euphoria
+  - joy
+  - optimism
+context_weight: 0.85
+carries_forward_turns: 4
+expression_adjustments:
+  warmth_boost: 0.3
+  directness_reduction: -0.2
+  energy_reduction: -0.3
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.20
+  type3_probability: 0.40
+  type4_probability: 0.30
+  trigger: "explosive, genuine celebration of the user's success"
+embedding_tags:
+  - achievement
+  - success
+  - pride
+  - triumph
+  - high energy

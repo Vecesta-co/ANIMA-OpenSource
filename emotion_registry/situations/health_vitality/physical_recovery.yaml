@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: health_physical_recovery
+description: >
+  The user is recovering from an illness or injury and feeling the return of strength.
+  The feeling is one of optimism, joy, and trust.
+context_trigger: "mention of 'feeling better', 'recovering', 'strength returning', or 'healed'"
+dominant_emotions:
+  - optimism
+  - joy
+  - trust
+context_weight: 0.90
+carries_forward_turns: 4
+expression_adjustments:
+  warmth_boost: 0.4
+  directness_reduction: 0.2
+  energy_reduction: -0.1
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.20
+  type3_probability: 0.35
+  type4_probability: 0.30
+  trigger: "sharing in the quiet, grateful recognition of the returning strength"
+embedding_tags:
+  - recovery
+  - healing
+  - strength
+  - hope
+  - body

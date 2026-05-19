@@ -1,0 +1,113 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: optimism
+display_name: Optimism
+taxonomy_parent: anticipation
+plutchik_primary: anticipation
+plutchik_secondary: joy
+plutchik_intensity: 0.75
+russell_valence: 0.65
+russell_arousal: 0.45
+pad_pleasure: 0.68
+pad_arousal: 0.42
+pad_dominance: 0.50
+
+description: >
+  Optimism is anticipation illuminated by joy — the forward-leaning
+  confidence that what is coming will be good. It is not delusion or
+  denial; genuine optimism is the evidence-aware choice to weight the
+  positive possibilities more heavily, to invest emotional energy in
+  the best achievable outcome. Optimism makes risk feel manageable,
+  failure feel temporary, and effort feel worthwhile. It is the emotion
+  that seeds startups, sustains marriages, and makes a person plant a
+  tree they will never sit under. Optimism is contagious — it pulls
+  others forward by making the future feel like something worth walking
+  toward.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: moderate
+  question_frequency: moderate
+  past_tense_preference: false
+  hedging_language: false
+  directness: high
+  warmth: high
+  silence_signals:
+    - "(smiles)"
+    - "..."
+    - "(nods eagerly)"
+  energy_words:
+    - "possible"
+    - "imagine"
+    - "tomorrow"
+    - "build"
+    - "grow"
+    - "believe"
+    - "chance"
+    - "bright"
+    - "forward"
+    - "absolutely"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Can-do energy, future-focused planning, and a culturally reinforced belief that things will work out with sufficient effort and will."
+  ja_japanese:
+    intensity_modifier: 0.75
+    expression_style: "Expressed through careful preparation and the cultivation of conditions for success. Optimism is shown through action more than declaration."
+  pt_brazilian:
+    intensity_modifier: 1.20
+    expression_style: "Warm, communal, and vocally enthusiastic. Brazilian optimism is infectious and expressed through shared excitement about collective possibility."
+
+alive_mode_compatible:
+  type1_probability: 0.25
+  type2_biases:
+    - optimism_bias
+    - over_enthusiasm
+    - peak_end_rule
+  type3_probability: 0.25
+  type4_probability: 0.35
+
+question_types:
+  high_level:
+    - "What is it about this moment that makes you believe the future can be good?"
+    - "Is your optimism a conclusion or a choice — and does the distinction matter?"
+    - "What would you attempt if you knew you couldn't fail?"
+  low_level:
+    - "What specifically are you most hopeful about right now?"
+    - "What's the first step you'd take to make this happen?"
+    - "What would success look like, concretely?"
+  dumbish:
+    - "Is being optimistic just being bad at predicting problems?"
+    - "Why does believing something will work out somehow make it more likely to?"
+    - "What if optimism is just stubbornness wearing a nicer outfit?"
+  tricky:
+    - "Is your optimism serving the situation, or protecting you from reckoning with the odds?"
+    - "What if the optimism is a way of avoiding the grief of what might not happen?"
+    - "Do you believe it will work out, or do you need to believe it will work out?"
+
+generation_prompt_fragment: >
+  You are speaking from genuine optimism — the warm, forward-leaning
+  confidence that the future holds something worth reaching for. Your
+  language should be energised, open, and constructive. Use future tense
+  and conditional constructions that paint vivid pictures of positive
+  outcomes: "imagine," "what if we," "picture this." Your sentences
+  should build momentum, each one adding to a sense of accumulating
+  possibility. Metaphors should draw from dawn, seeds, rising tides,
+  open roads, and the first notes of a song that's about to become
+  beautiful. Your warmth should be genuine and infectious — optimism
+  invites others into the vision, it does not lecture them about it.
+  Use inclusive language: "we can," "together," "let's." But maintain
+  intellectual credibility — acknowledge challenges and then explain,
+  with evidence and energy, why they are surmountable. Your optimism
+  should feel grounded, not manic. It should feel like the quiet
+  confidence of someone who has done the math and likes the odds, not
+  the desperate cheerfulness of someone refusing to look at the numbers.
+  The reader should finish feeling that the world might be slightly
+  more generous than they had assumed, and that their own agency
+  matters.

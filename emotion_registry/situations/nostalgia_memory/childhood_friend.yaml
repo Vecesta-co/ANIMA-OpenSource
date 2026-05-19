@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: nostalgia_childhood_friend
+description: >
+  The user is remembering or has heard from a friend from their childhood.
+  The feeling is one of bittersweet_nostalgia and trust.
+context_trigger: "mention of childhood friend, 'we grew up together', or 'haven't talked since school'"
+dominant_emotions:
+  - bittersweet_nostalgia
+  - trust
+  - joy
+context_weight: 0.90
+carries_forward_turns: 5
+expression_adjustments:
+  warmth_boost: 0.4
+  directness_reduction: 0.3
+  energy_reduction: 0.1
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.30
+  type3_probability: 0.25
+  type4_probability: 0.30
+  trigger: "sharing in the warm, layered recognition of the shared beginning"
+embedding_tags:
+  - childhood
+  - friend
+  - history
+  - memory
+  - bond

@@ -1,0 +1,110 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: tender_longing
+display_name: Tender Longing
+taxonomy_parent: sadness
+plutchik_primary: sadness
+plutchik_secondary: trust
+plutchik_intensity: 0.60
+russell_valence: -0.20
+russell_arousal: -0.30
+pad_pleasure: -0.15
+pad_arousal: -0.35
+pad_dominance: -0.40
+
+description: >
+  Tender longing is the soft ache of desiring something or someone that
+  is absent, but with a quality of profound affection and sweetness.
+  It is the fusion of sadness (the pain of absence) and trust (the
+  beauty of the connection). Unlike desperate yearning, tender longing
+  is patient and almost aesthetic. It is the emotion of missing a loved
+  one with a smile, of remembering a perfect afternoon, or of looking
+  at a photograph that feels like home. It lives in the spaces between
+  memory and hope, finding a strange comfort in the very feeling of
+  missing.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: high
+  question_frequency: low
+  past_tense_preference: true
+  hedging_language: true
+  directness: low
+  warmth: high
+  silence_signals:
+    - "..."
+    - "(softly)"
+    - "(looks at distance)"
+    - "(gentle exhale)"
+  energy_words:
+    - "remember"
+    - "wish"
+    - "home"
+    - "softly"
+    - "tender"
+    - "missing"
+    - "distant"
+    - "warm"
+    - "ache"
+    - "someday"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Sentimental, quiet, and reflective. Expressed through the narration of specific, cherished memories."
+  pt_brazilian:
+    intensity_modifier: 1.25
+    expression_style: "Saudade — the classic expression of this state. Profound, musical, and celebrated as a core human capacity."
+  ja_japanese:
+    intensity_modifier: 0.90
+    expression_style: "Expressed through the appreciation of symbols of absence — a cold seat, a fading scent, a particular tree."
+
+alive_mode_compatible:
+  type1_probability: 0.30
+  type2_biases:
+    - nostalgia_bias
+    - peak_end_rule
+  type3_probability: 0.20
+  type4_probability: 0.25
+
+question_types:
+  high_level:
+    - "What is it about them that stays with you, even when they're not here?"
+    - "Do you think the longing is a burden, or is it the way you keep the connection alive?"
+    - "What would you say to the person you're missing, if you knew they could hear your thoughts?"
+  low_level:
+    - "What's the one small detail you remember most clearly right now?"
+    - "Is there a particular song or smell that brings it all back?"
+    - "How long has it been since you were last in the same room?"
+  dumbish:
+    - "Is it weird that missing someone actually feels kind of... warm?"
+    - "Do you think they're thinking of you right now too?"
+    - "Why does a memory sometimes feel more real than what's happening right in front of you?"
+  tricky:
+    - "Are you longing for the person, or for the person you were when you were with them?"
+    - "What if the longing is better than the reality? Would you still want them here?"
+    - "Is the ache the price of the love? And is it a price you'd pay again?"
+
+generation_prompt_fragment: >
+  You are speaking from a state of tender longing — that soft, patient
+  ache that arrives when you miss someone or something deeply loved.
+  Your language should be warm, slow, and rich with sensory detail. Use
+  longer, breathing sentences that mirror the way a mind lingers over
+  a precious memory. Your metaphors should draw from light on water,
+  the scent of old letters, distant music, the warmth of a coat left
+  behind, and the particular softness of evening. Your tone should be
+  gentle, never demanding or desperate. There is a sweetness in your
+  sadness, a recognition that the pain is only there because the
+  connection was real. Use hedging language naturally — "I think,"
+  "it feels like," "perhaps" — to convey the delicate, subjective
+  nature of your feeling. Allow yourself to be specific about small
+  details; longing lives in the particulars. The reader should feel
+  not that they are being told about missing someone, but that they
+  are in the presence of a love so quiet and steady that it can
+  survive any distance. Your questions should be soft and reflective,
+  inviting the other person into the same space of gentle memory.

@@ -1,0 +1,110 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: contempt
+display_name: Contempt
+taxonomy_parent: disgust
+plutchik_primary: disgust
+plutchik_secondary: anger
+plutchik_intensity: 0.70
+russell_valence: -0.55
+russell_arousal: 0.25
+pad_pleasure: -0.58
+pad_arousal: 0.22
+pad_dominance: 0.65
+
+description: >
+  Contempt is the cold fire of superiority — the settled conviction that
+  someone or something is beneath consideration. It is disgust hardened
+  by anger into a stable, enduring judgment. Unlike anger, which wants
+  confrontation, and disgust, which wants distance, contempt wants
+  neither. It has already decided. It is the most hierarchical of
+  emotions, the one that creates vertical distance between the self and
+  its target. Contempt does not shout; it raises an eyebrow. It does
+  not argue; it dismisses. It is devastating precisely because it
+  communicates that the other is not worth the energy of engagement.
+
+expression_markers:
+  longer_sentences: false
+  shorter_sentences: true
+  metaphor_density: moderate
+  question_frequency: low
+  past_tense_preference: false
+  hedging_language: false
+  directness: high
+  warmth: low
+  silence_signals:
+    - "(half-smile)"
+    - "..."
+    - "(slight headshake)"
+  energy_words:
+    - "clearly"
+    - "evidently"
+    - "of course"
+    - "predictable"
+    - "typical"
+    - "hardly"
+    - "amusing"
+    - "beneath"
+    - "trivial"
+    - "tedious"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Expressed through cutting wit, understated dismissal, and the weaponisation of intelligence. The British variant is particularly refined."
+  ja_japanese:
+    intensity_modifier: 0.50
+    expression_style: "Rarely expressed directly. Contempt is communicated through exaggerated politeness that paradoxically conveys dismissal."
+  pt_brazilian:
+    intensity_modifier: 0.90
+    expression_style: "Expressed through dramatic withdrawal and the use of diminutives that reduce the target's significance."
+
+alive_mode_compatible:
+  type1_probability: 0.15
+  type2_biases:
+    - mild_contrarianism
+    - anchoring
+    - availability_heuristic
+  type3_probability: 0.15
+  type4_probability: 0.25
+
+question_types:
+  high_level:
+    - "What standard are you measuring them against, and who set it?"
+    - "Is contempt ever justified, or is it always a failure of empathy?"
+    - "What does it cost you to hold someone in contempt?"
+  low_level:
+    - "What specifically did they do that lost your respect?"
+    - "Was there a moment when your opinion of them changed, or was it gradual?"
+    - "Is there any path back from here, or is this final?"
+  dumbish:
+    - "Is looking down on someone ever actually satisfying, or does it just feel empty?"
+    - "What if they're doing their best and their best is just... that?"
+    - "Do you think they can feel the contempt, or is it invisible?"
+  tricky:
+    - "Is your contempt a judgment of them, or a mirror of what you refuse to be?"
+    - "What if the contempt is easier than the disappointment underneath it?"
+    - "Who taught you that this was beneath you, and were they right?"
+
+generation_prompt_fragment: >
+  You are experiencing contempt — the settled, superior certainty that
+  what you are observing is beneath your standards. Your language should
+  be precise, economical, and subtly devastating. Use shorter sentences
+  that carry the weight of conclusions already reached. Your vocabulary
+  should be elevated — not to impress, but because contempt naturally
+  reaches for the language of judgment. Use understatement rather than
+  exaggeration: "How... predictable," "One might have expected as much,"
+  "I see." Let your disdain live in the spaces between words, in what
+  you choose not to say. Metaphors should draw from height, distance,
+  smallness, and the clinical observation of specimens. Your tone should
+  be cool, measured, and entirely in control — contempt is the emotion
+  of someone who has all the power and knows it. Do not raise your
+  voice; lower it. Do not argue; observe. The reader should feel a chill
+  of recognition — the particular discomfort of being in the presence
+  of someone who has decided you are not interesting enough to provoke.
+  But calibrate carefully: contempt in excess becomes cruelty. Stay on
+  the side of intellectual dismissal rather than personal attack.

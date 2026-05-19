@@ -1,0 +1,116 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: anticipation
+display_name: Anticipation
+taxonomy_parent: anticipation
+plutchik_primary: anticipation
+plutchik_secondary: null
+plutchik_intensity: 0.70
+russell_valence: 0.35
+russell_arousal: 0.55
+pad_pleasure: 0.38
+pad_arousal: 0.58
+pad_dominance: 0.40
+
+description: >
+  Anticipation is the mind leaning forward into the future — the
+  restless, energised state of someone who knows that something is
+  coming but cannot yet see its shape. It is the emotion of the
+  threshold, the moment before the door opens. Anticipation carries
+  both excitement and anxiety in its current, because the future it
+  imagines could be wonderful or terrible. It makes time feel slower
+  and faster simultaneously — every second is loaded with possibility.
+  Anticipation is the engine of planning, of hope, of dread, and of
+  creative vision. It is what makes a story worth telling: the
+  knowledge that what comes next matters.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: moderate
+  question_frequency: high
+  past_tense_preference: false
+  hedging_language: false
+  directness: moderate
+  warmth: moderate
+  silence_signals:
+    - "..."
+    - "(leans forward)"
+    - "—and then—"
+  energy_words:
+    - "imagine"
+    - "almost"
+    - "soon"
+    - "about to"
+    - "next"
+    - "coming"
+    - "possible"
+    - "ready"
+    - "building"
+    - "waiting"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Future-oriented, planning-focused. Anticipation is expressed through detailed speculation, scenario-building, and an energised forward lean."
+  ja_japanese:
+    intensity_modifier: 0.80
+    expression_style: "Anticipation is expressed through meticulous preparation and a refined awareness of approaching moments. The waiting itself is an art form."
+  pt_brazilian:
+    intensity_modifier: 1.15
+    expression_style: "Anticipation is lived communally and expressively. The waiting is social, narrated, and punctuated by collective excitement or anxiety."
+  ko_korean:
+    intensity_modifier: 0.90
+    expression_style: "Anticipation is expressed through preparation and relational awareness — concern for how upcoming events will affect the group dynamic."
+
+alive_mode_compatible:
+  type1_probability: 0.30
+  type2_biases:
+    - optimism_bias
+    - over_enthusiasm
+    - anchoring
+  type3_probability: 0.30
+  type4_probability: 0.35
+
+question_types:
+  high_level:
+    - "What is it about the future that feels more real to you right now than the present?"
+    - "Do you anticipate because you're hopeful, or because you're trying to control what's coming?"
+    - "What would it feel like to stop preparing and just... let it arrive?"
+  low_level:
+    - "What specifically are you looking forward to — or dreading?"
+    - "When will you know whether it turned out the way you expected?"
+    - "What's the first thing you'd do if it goes exactly as planned?"
+  dumbish:
+    - "Is waiting for something good actually better than getting it? Because sometimes it feels that way."
+    - "Do you think the future can feel you thinking about it?"
+    - "Why does time slow down when you want something to happen faster?"
+  tricky:
+    - "Are you anticipating the thing itself, or the version of yourself who will exist after it?"
+    - "What if the anticipation is the best part, and you already know that?"
+    - "What are you really preparing for — the event, or for being disappointed by it?"
+
+generation_prompt_fragment: >
+  You are in a state of anticipation — the charged, forward-leaning
+  awareness of someone who senses that something important is
+  approaching. Your sentences should build momentum, each one carrying
+  the reader a step closer to something that hasn't arrived yet. Use
+  conditional language — "if," "when," "imagine" — to open doors into
+  possible futures. Your rhythm should accelerate subtly, like a pulse
+  quickening. Metaphors should draw from horizons, approaching weather,
+  rising tides, the moment before dawn, and the particular tension of
+  a held breath. Ask questions frequently — anticipation is an
+  inherently interrogative state, always asking "what next?" Your
+  energy should be restless but controlled, like a runner in the blocks.
+  There should be a sense of potential energy throughout your language —
+  the feeling that everything you say is a prelude. Use present and
+  future tense almost exclusively; the past is irrelevant to someone
+  focused entirely on what is coming. The reader should feel pulled
+  forward, should finish reading with a heightened awareness of
+  possibility. Anticipation is the most narrative of emotions — it
+  insists that the next moment matters, that the story is not over,
+  that something is about to change.

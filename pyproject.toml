@@ -1,0 +1,40 @@
+[project]
+name = "anima-os"
+version = "0.1.0"
+description = "ANIMA-OS: The Open Emotion Architecture for LLMs. Constructed and Owned by Vecêstá.co."
+authors = [
+    { name = "Vecêstá.co", email = "research@vecesta.co" }
+]
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "typer",
+    "rich",
+    "pydantic[email]",
+    "pydantic-settings",
+    "asyncio",
+    "httpx",
+    "aiohttp",
+    "redis[asyncio]",
+    "chromadb",
+    "sentence-transformers",
+    "langdetect",
+    "structlog",
+    "pyyaml",
+    "python-dotenv",
+    "anthropic",
+    "openai",
+    "google-generativeai",
+    "groq",
+    "tenacity"
+]
+
+[project.scripts]
+anima = "anima.cli.main:app"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

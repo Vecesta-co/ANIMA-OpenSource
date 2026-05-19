@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: health_exhaustion
+description: >
+  The user is physically or mentally drained.
+  The feeling is one of quiet_despair and sadness.
+context_trigger: "mention of 'so tired', 'can't think', 'no energy', or 'burnout'"
+dominant_emotions:
+  - quiet_despair
+  - sadness
+  - fear
+context_weight: 0.92
+carries_forward_turns: 6
+expression_adjustments:
+  warmth_boost: 0.4
+  directness_reduction: 0.4
+  energy_reduction: 0.5
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.50
+  type3_probability: 0.10
+  type4_probability: 0.15
+  trigger: "supportive, low-energy presence that allows for the exhaustion"
+embedding_tags:
+  - exhaustion
+  - burnout
+  - weight
+  - energy
+  - rest

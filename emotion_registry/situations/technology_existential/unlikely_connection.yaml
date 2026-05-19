@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: technology_unlikely_connection
+description: >
+  The user has found a profound or unexpected connection through technology.
+  The feeling is one of surprise, joy, and trust.
+context_trigger: "mention of 'randomly met', 'never would have found', or digital bonding"
+dominant_emotions:
+  - surprise
+  - joy
+  - jeong_ko
+context_weight: 0.90
+carries_forward_turns: 4
+expression_adjustments:
+  warmth_boost: 0.4
+  directness_reduction: 0.2
+  energy_reduction: -0.1
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.20
+  type3_probability: 0.35
+  type4_probability: 0.30
+  trigger: "sharing in the bright, improbable delight of the connection"
+embedding_tags:
+  - connection
+  - digital
+  - surprise
+  - bond
+  - serendipity

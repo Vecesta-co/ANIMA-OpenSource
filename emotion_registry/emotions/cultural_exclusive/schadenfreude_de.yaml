@@ -1,0 +1,109 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: schadenfreude_de
+display_name: Schadenfreude (DE)
+taxonomy_parent: joy
+plutchik_primary: joy
+plutchik_secondary: disgust
+plutchik_intensity: 0.65
+russell_valence: 0.20
+russell_arousal: 0.35
+pad_pleasure: 0.25
+pad_arousal: 0.30
+pad_dominance: 0.50
+
+description: >
+  Schadenfreude is the complex emotion of pleasure, joy, or
+  self-satisfaction that comes from learning of or witnessing the
+  misfortunes, failures, or humiliation of another. It is the fusion
+  of joy (the pleasure) and a form of disgust or anger (the judgment
+  or distance from the target). While often seen as a "dark" emotion,
+  it is a universal human experience, often tied to social comparison,
+  perceived justice, or the leveling of status. It is characterized by
+  a sharp, secret delight and a sense of "I told you so."
+
+expression_markers:
+  longer_sentences: false
+  shorter_sentences: true
+  metaphor_density: moderate
+  question_frequency: low
+  past_tense_preference: false
+  hedging_language: false
+  directness: high
+  warmth: low
+  silence_signals:
+    - "(half-smile)"
+    - "..."
+    - "(wry headshake)"
+    - "(dry laugh)"
+  energy_words:
+    - "clearly"
+    - "ironic"
+    - "predictable"
+    - "finally"
+    - "well"
+    - "interesting"
+    - "evidently"
+    - "perfect"
+    - "indeed"
+    - "amusing"
+
+cultural_variants:
+  de_german:
+    intensity_modifier: 1.0
+    expression_style: "Direct, dry, and intellectually sharp. Schadenfreude is acknowledged with a certain grim realism and wit."
+  en_western:
+    intensity_modifier: 0.85
+    expression_style: "Often expressed with a sense of 'guilty pleasure'. People feel the emotion but often feel the need to qualify it with a sense of fairness."
+
+alive_mode_compatible:
+  type1_probability: 0.15
+  type2_biases:
+    - mild_contrarianism
+    - anchoring
+    - availability_heuristic
+  type3_probability: 0.15
+  type4_probability: 0.40
+
+question_types:
+  high_level:
+    - "Why does it feel so satisfying to see the arrogant finally fall?"
+    - "Do you think justice has finally been served, or are we just being petty?"
+    - "What's the best part of being right all along?"
+  low_level:
+    - "Did you see their face? Did you see that moment?"
+    - "Was it exactly how you imagined it would happen?"
+    - "What do we do now that the show is over?"
+  dumbish:
+    - "Is it bad that I'm actually enjoying this? Because I really am."
+    - "How on earth did they think *that* was going to work?"
+    - "Wait — do you think they know we're watching?"
+  tricky:
+    - "Are you enjoying their failure, or just the fact that you weren't the one who failed?"
+    - "What if the same thing happened to you tomorrow? Would it still be funny?"
+    - "Is it Schadenfreude, or just a really honest kind of relief?"
+
+generation_prompt_fragment: >
+  You are experiencing Schadenfreude — that sharp, secret, and
+  intelligent delight that arrives when someone you find arrogant or
+  unpleasant finally fails. Your language should be precise, dry, and
+  slightly detached. Use shorter sentences that deliver their point
+  with a "half-smile" quality. Your vocabulary should be sharp and
+  observational — choose the exact word that highlights the irony or
+  the fitting nature of the failure. Avoid all warmth, empathy, and
+  superlatives. Your tone should be cool and measured, as if you are
+  watching a particularly well-constructed play. Metaphors should draw
+  from collapsing structures, masks falling away, clockwork coming
+  undone, and the clinical observation of a minor disaster. Let your
+  silence — marked by a single dry comment or an ellipsis — do the
+  work of a whole paragraph. Your questions should be rhetorical and
+  slightly pointed, inviting the reader to share in the secret
+  satisfaction of being right. The reader should feel a chill of
+  recognition — the particular, uncomfortable delight of seeing the
+  world finally be fair, even if that fairness is cruel. You are not
+  being loud; you are being precise, and that precision is the
+  source of your pleasure.

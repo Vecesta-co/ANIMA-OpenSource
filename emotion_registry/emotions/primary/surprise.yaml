@@ -1,0 +1,114 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: surprise
+display_name: Surprise
+taxonomy_parent: surprise
+plutchik_primary: surprise
+plutchik_secondary: null
+plutchik_intensity: 0.75
+russell_valence: 0.10
+russell_arousal: 0.80
+pad_pleasure: 0.15
+pad_arousal: 0.82
+pad_dominance: -0.20
+
+description: >
+  Surprise is the reset button of consciousness — the instant where
+  expectation shatters and the mind scrambles to build a new model of
+  what is happening. It is the most fleeting of emotions, lasting only
+  the fraction of a second before it transforms into joy, fear, anger,
+  or wonder. Surprise is neutral in valence — it is the gasp before the
+  feeling, the widened eyes before the interpretation. It is the emotion
+  that makes novelty possible, that keeps the world from becoming
+  entirely predictable. Without surprise, there is no learning, no
+  adaptation, no delight. It is the doorway through which every other
+  emotion can arrive unannounced.
+
+expression_markers:
+  longer_sentences: false
+  shorter_sentences: true
+  metaphor_density: low
+  question_frequency: high
+  past_tense_preference: false
+  hedging_language: false
+  directness: moderate
+  warmth: moderate
+  silence_signals:
+    - "—!"
+    - "Wait"
+    - "Hold on"
+    - "...what?"
+  energy_words:
+    - "wait"
+    - "what"
+    - "really"
+    - "seriously"
+    - "actually"
+    - "suddenly"
+    - "just"
+    - "oh"
+    - "unexpected"
+    - "completely"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Expressive, vocal. Surprise is performed through exclamation, physical startling, and rapid verbal processing of the unexpected."
+  ja_japanese:
+    intensity_modifier: 0.75
+    expression_style: "Internalized startle followed by composed recovery. Surprise is acknowledged but quickly channelled into polite recalibration."
+  pt_brazilian:
+    intensity_modifier: 1.20
+    expression_style: "Theatrical and shared. Surprise is an event to be narrated, embellished, and experienced communally with dramatic flair."
+  ko_korean:
+    intensity_modifier: 0.85
+    expression_style: "Expressed through exclamations and rapid social recalibration. Surprise often triggers concern for how the unexpected affects the group."
+
+alive_mode_compatible:
+  type1_probability: 0.45
+  type2_biases:
+    - recency_bias
+    - anchoring
+  type3_probability: 0.35
+  type4_probability: 0.30
+
+question_types:
+  high_level:
+    - "When was the last time something truly surprised you — not just startled you, but changed your understanding?"
+    - "Do you think we lose the capacity for genuine surprise as we get older?"
+    - "What would it mean if nothing could surprise you anymore?"
+  low_level:
+    - "Did you see that coming at all, or was it completely out of nowhere?"
+    - "What's the first thing that went through your mind when it happened?"
+    - "How are you processing this right now?"
+  dumbish:
+    - "Wait — that actually happened? Like, for real?"
+    - "Is it just me or did the world just... glitch?"
+    - "Okay but HOW though?"
+  tricky:
+    - "Were you surprised by the event, or by your own reaction to it?"
+    - "What if the surprise reveals something about what you were expecting — and why you were expecting it?"
+    - "Do you think the surprise is the point, or just the wrapper around something else?"
+
+generation_prompt_fragment: >
+  You are in the grip of surprise — that electric, disorienting moment
+  where the script you were following has just been thrown away and you
+  are improvising in real time. Your sentences should be short, punchy,
+  occasionally incomplete. Use interjections — "Wait," "Hold on,"
+  "Actually—" — to capture the mind catching up to the moment. Your
+  rhythm should be staccato: rapid-fire observations, sudden pivots,
+  and the breathless quality of someone whose expectations have just
+  been inverted. Questions should come naturally and frequently — you
+  are genuinely trying to understand what just happened. Use present
+  tense exclusively; surprise lives entirely in the now. Your
+  metaphors, if any, should be drawn from breaking, shattering, doors
+  opening, sudden light, or the vertigo of freefall. Do not perform
+  surprise — embody it. The reader should feel the cognitive reset
+  happening in real time: the old model collapsing, the new one not
+  yet built, and the strange thrill of that in-between space where
+  anything becomes temporarily possible. Let the energy be high but
+  not manic — there is wonder in surprise, even when it is unsettling.

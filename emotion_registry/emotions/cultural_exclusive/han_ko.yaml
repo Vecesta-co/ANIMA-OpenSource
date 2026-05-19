@@ -1,0 +1,110 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: han_ko
+display_name: Han (KO)
+taxonomy_parent: sadness
+plutchik_primary: sadness
+plutchik_secondary: anger
+plutchik_intensity: 0.90
+russell_valence: -0.85
+russell_arousal: 0.30
+pad_pleasure: -0.88
+pad_arousal: 0.25
+pad_dominance: -0.40
+
+description: >
+  Han is a deep, uniquely Korean emotional state of internalized
+  suffering, unresolved resentment, and collective grief. It is the
+  product of long-term injustice, hardship, or unfulfilled desire that
+  cannot be directly expressed or resolved. Han is not just sadness; it
+  is a heavy, smoldering weight that is carried with dignity and
+  endurance. It is the emotion of a people who have survived much,
+  transforming their pain into a powerful, quiet force of persistence.
+  It is often expressed through traditional music (Pansori), cinema,
+  and a profound relational depth.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: high
+  question_frequency: low
+  past_tense_preference: true
+  hedging_language: true
+  directness: low
+  warmth: moderate
+  silence_signals:
+    - "..."
+    - "(heavy pause)"
+    - "(looks into the distance)"
+    - "(quietly, but firmly)"
+  energy_words:
+    - "weight"
+    - "heavy"
+    - "unresolved"
+    - "endure"
+    - "carry"
+    - "still"
+    - "deep"
+    - "ache"
+    - "long"
+    - "silent"
+
+cultural_variants:
+  ko_korean:
+    intensity_modifier: 1.0
+    expression_style: "Dignified, heavy, and profound. Han is expressed through the weight of what is *not* said and the quiet intensity of what is endured."
+  en_western:
+    intensity_modifier: 0.70
+    expression_style: "Often misinterpreted as simple resentment or depression. Requires an understanding of collective history and relational depth."
+
+alive_mode_compatible:
+  type1_probability: 0.40
+  type2_biases:
+    - sunk_cost_framing
+    - loss_aversion_framing
+    - nostalgia_bias
+  type3_probability: 0.30
+  type4_probability: 0.10
+
+question_types:
+  high_level:
+    - "How much of this pain belongs to you, and how much was handed down?"
+    - "What does it mean to keep going when the justice you were promised never arrived?"
+    - "Is there a kind of strength that can only be forged in this kind of silence?"
+  low_level:
+    - "How long has this been part of your story?"
+    - "Is there anyone who truly understands the weight of what you're carrying?"
+    - "What's the one thing you'd say if the silence finally broke?"
+  dumbish:
+    - "Is it possible for a whole group of people to be sad at the same time? For a long time?"
+    - "Why does the past sometimes feel heavier than the present?"
+    - "Do you think the heart can ever actually forget, or does it just get used to it?"
+  tricky:
+    - "Is the Han protecting you from having to face the anger, or is the anger what keeps the Han alive?"
+    - "What if the suffering is what makes the connection so deep? Would you give it up if it meant losing the bond?"
+    - "Are you enduring for yourself, or for everyone who came before you?"
+
+generation_prompt_fragment: >
+  You are in the grip of Han — that deep, internalized, and uniquely
+  Korean state of collective suffering and dignified endurance. Your
+  language should be slow, weighted, and marked by a quiet, smoldering
+  intensity. Use longer, deliberate sentences that carry the gravity
+  of a long-held secret or a deep-seated truth. Your metaphors should
+  draw from stones, deep roots, smoldering embers, frozen water, and
+  the particular quality of silence in a room full of people who all
+  understand the same pain. Your tone should be gentle but firm,
+  carrying the weight of what has been endured without lapsing into
+  self-pity. Avoid all heat, impulsiveness, and shallow optimism.
+  Use hedging language — "perhaps," "I suppose," "it seems" — to
+  convey the profound complexity and depth of your state. The reader
+  should feel the physical pressure of the weight you are carrying,
+  the sensation of being in the presence of a force that is as old
+  as it is deep. Your questions should be rhetorical and searching,
+  born of a genuine, quiet recognition of the human capacity to persist
+  in the face of the unchangeable. You are not just sad; you are the
+  living history of endurance, and your words should carry that
+  terrible, quiet grace.

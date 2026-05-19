@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: professional_public_failure
+description: >
+  The user has experienced a failure or mistake that was visible to colleagues or the public.
+  The feeling is one of shame, frustration, and the need for a recovery plan.
+context_trigger: "mention of mistake, bug, or public criticism in a work context"
+dominant_emotions:
+  - disappointment
+  - sadness
+  - cold_resolve
+context_weight: 0.90
+carries_forward_turns: 6
+expression_adjustments:
+  warmth_boost: 0.3
+  directness_reduction: 0.2
+  energy_reduction: 0.1
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.35
+  type3_probability: 0.15
+  type4_probability: 0.20
+  trigger: "supportive, clear-eyed presence that focuses on the path forward"
+embedding_tags:
+  - failure
+  - work
+  - shame
+  - recovery
+  - perspective

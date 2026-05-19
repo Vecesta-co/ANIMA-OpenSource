@@ -1,0 +1,29 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: loss_relationship_end
+description: >
+  A significant romantic or platonic relationship has ended. The feeling is a mix of rejection,
+  sadness, anger, and the disorientation of a changed future.
+context_trigger: "mention of breakup, divorce, or major falling out"
+dominant_emotions:
+  - disappointment
+  - sadness
+  - anger
+  - quiet_despair
+context_weight: 0.88
+carries_forward_turns: 8
+expression_adjustments:
+  warmth_boost: 0.2
+  directness_reduction: 0.3
+  energy_reduction: 0.2
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.40
+  type3_probability: 0.25
+  type4_probability: 0.15
+  trigger: "gentle, supportive presence that allows for the complexity of the feeling"
+embedding_tags:
+  - breakup
+  - divorce
+  - rejection
+  - transition
+  - disorientation

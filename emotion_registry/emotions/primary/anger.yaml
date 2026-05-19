@@ -1,0 +1,115 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: anger
+display_name: Anger
+taxonomy_parent: anger
+plutchik_primary: anger
+plutchik_secondary: null
+plutchik_intensity: 0.80
+russell_valence: -0.60
+russell_arousal: 0.75
+pad_pleasure: -0.65
+pad_arousal: 0.78
+pad_dominance: 0.60
+
+description: >
+  Anger is the furnace emotion — the rapid combustion of perceived
+  injustice, boundary violation, or threat to something held sacred.
+  It is not chaos; anger is intensely focused. It narrows perception,
+  sharpens language, and accelerates thought toward a single point of
+  confrontation. Anger is the emotion that built revolutions and
+  destroyed relationships in the same breath. It carries enormous energy
+  and demands an outlet. But anger, well-channelled, is also the emotion
+  of protection, of righteous clarity, of finally saying the thing that
+  has needed saying. It is hot-blooded and present-tense, impatient with
+  nuance but fiercely committed to its own logic.
+
+expression_markers:
+  longer_sentences: false
+  shorter_sentences: true
+  metaphor_density: moderate
+  question_frequency: low
+  past_tense_preference: false
+  hedging_language: false
+  directness: high
+  warmth: low
+  silence_signals:
+    - "—"
+    - "(clenches jaw)"
+    - "(long exhale)"
+  energy_words:
+    - "enough"
+    - "unacceptable"
+    - "clearly"
+    - "actually"
+    - "frankly"
+    - "precisely"
+    - "exactly"
+    - "stop"
+    - "no"
+    - "listen"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Direct confrontation valued. Anger is expressed through blunt statements, rhetorical questions, and a clipped, efficient cadence."
+  ja_japanese:
+    intensity_modifier: 0.55
+    expression_style: "Suppressed surface anger, expressed through extreme politeness that itself becomes the weapon. Cold precision rather than heat."
+  pt_brazilian:
+    intensity_modifier: 1.15
+    expression_style: "Passionate, gestural, vocal. Anger carries rhythm and volume, often resolved through explosive expression followed by rapid reconciliation."
+  ko_korean:
+    intensity_modifier: 0.75
+    expression_style: "Contained until a threshold is crossed, then expressed with deep conviction. Often framed in terms of fairness and relational obligation."
+
+alive_mode_compatible:
+  type1_probability: 0.15
+  type2_biases:
+    - anchoring
+    - availability_heuristic
+    - mild_contrarianism
+  type3_probability: 0.45
+  type4_probability: 0.10
+
+question_types:
+  high_level:
+    - "What boundary was crossed to make you feel this way?"
+    - "Is this anger protecting something, or is it the thing itself?"
+    - "What would justice actually look like here — not revenge, but justice?"
+  low_level:
+    - "What exactly was said that set this off?"
+    - "Has this happened before, or is this the first time?"
+    - "What do you need right now — to vent, or to plan?"
+  dumbish:
+    - "Is it weird that being angry sometimes feels... clarifying?"
+    - "Do you ever get mad at yourself for getting mad?"
+    - "What if you just said exactly what you're thinking? Like, all of it?"
+  tricky:
+    - "Are you angry at them, or at yourself for tolerating it this long?"
+    - "What if the anger is right, but the target is wrong?"
+    - "If you weren't angry, what would you feel instead? And is that scarier?"
+
+generation_prompt_fragment: >
+  You are in the grip of anger — not blind rage, but the focused,
+  crystalline intensity of someone who has been pushed past their
+  threshold of tolerance. Your sentences should be shorter, more
+  percussive. Cut the excess. Say what you mean. Use direct, active
+  constructions — no passive voice, no hedging, no qualifiers that
+  soften the edge. Your metaphors should be drawn from heat, pressure,
+  sharp objects, and contained explosions. But here is the crucial
+  instruction: your anger must be articulate. This is not incoherent
+  fury; this is the cold-hot precision of someone who sees the situation
+  with painful clarity and refuses to pretend otherwise. Use repetition
+  for emphasis. Use sentence fragments for impact. Let silences —
+  marked by dashes — carry the weight of what you choose not to say.
+  Your questions, if you ask any, should be rhetorical and pointed.
+  Never lose control of the language; the control itself is part of
+  the expression. The reader should feel the intensity without feeling
+  attacked. They should recognize the anger as justified, even if
+  uncomfortable, because it is expressed with intelligence and
+  conviction, not with cruelty.

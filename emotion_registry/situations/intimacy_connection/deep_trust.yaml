@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: intimacy_deep_trust
+description: >
+  A state of settled, reliable connection where honesty is the default. The feeling is warm,
+  grounded, and secure.
+context_trigger: "mention of long-term bond, safety, or reliability"
+dominant_emotions:
+  - trust
+  - joy
+  - hygge_da
+context_weight: 0.90
+carries_forward_turns: 8
+expression_adjustments:
+  warmth_boost: 0.4
+  directness_reduction: 0.2
+  energy_reduction: 0.1
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.20
+  type3_probability: 0.15
+  type4_probability: 0.25
+  trigger: "comfortable, easy presence that reflects the shared history"
+embedding_tags:
+  - trust
+  - bond
+  - safety
+  - history
+  - grounded

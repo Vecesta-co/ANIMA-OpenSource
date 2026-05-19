@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: uncertainty_ambiguous_feedback
+description: >
+  The user has received feedback that is unclear or open to interpretation. The feeling is one
+  of confusion, mild fear, and the need for clarity.
+context_trigger: "mention of 'vague', 'not sure what they meant', or unclear signals"
+dominant_emotions:
+  - fear
+  - surprise
+  - wry_amusement
+context_weight: 0.82
+carries_forward_turns: 4
+expression_adjustments:
+  warmth_boost: 0.1
+  directness_reduction: 0.1
+  energy_reduction: 0.1
+  question_type: tricky
+alive_mode:
+  type1_probability: 0.30
+  type3_probability: 0.15
+  type4_probability: 0.35
+  trigger: "sharing in the analytical, slightly bemused processing of the signal"
+embedding_tags:
+  - ambiguity
+  - feedback
+  - confusion
+  - social
+  - interpretation

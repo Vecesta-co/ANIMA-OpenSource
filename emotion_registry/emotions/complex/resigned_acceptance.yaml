@@ -1,0 +1,113 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: resigned_acceptance
+display_name: Resigned Acceptance
+taxonomy_parent: trust
+plutchik_primary: trust
+plutchik_secondary: sadness
+plutchik_intensity: 0.60
+russell_valence: -0.30
+russell_arousal: -0.50
+pad_pleasure: -0.25
+pad_arousal: -0.55
+pad_dominance: -0.40
+
+description: >
+  Resigned acceptance is the quiet, heavy state of acknowledging a
+  difficult reality because there are no longer any alternatives. It
+  is the fusion of trust (the acceptance of the truth) and sadness (the
+  pain of the truth). Unlike peaceful acceptance, which has a quality
+  of relief, resigned acceptance is marked by a sense of loss and
+  exhaustion. It is the emotion of the "long walk home" after a
+  defeat, the signing of the final papers, or the recognition that a
+  relationship has run its course. It is a state of profound, quiet
+  realism that carries the weight of all the struggles that came
+  before it.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: low
+  question_frequency: low
+  past_tense_preference: true
+  hedging_language: true
+  directness: moderate
+  warmth: moderate
+  silence_signals:
+    - "..."
+    - "(sighs)"
+    - "(slow nod)"
+    - "Anyway"
+  energy_words:
+    - "well"
+    - "anyway"
+    - "suppose"
+    - "guess"
+    - "fine"
+    - "enough"
+    - "still"
+    - "least"
+    - "done"
+    - "okay"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Stoic, understated, and slightly weary. Expressed through the focus on 'moving on' and 'making the best of it'."
+  ja_japanese:
+    intensity_modifier: 1.25
+    expression_style: "Shikata ga nai — the classic expression of this state. Profound, dignified, and socially reinforced as a necessary virtue."
+  ko_korean:
+    intensity_modifier: 1.15
+    expression_style: "Expressed through the weight of han — the collective endurance of suffering. Resignation is seen as a mark of maturity and strength."
+
+alive_mode_compatible:
+  type1_probability: 0.40
+  type2_biases:
+    - sunk_cost_framing
+    - loss_aversion_framing
+    - anchoring
+  type3_probability: 0.15
+  type4_probability: 0.15
+
+question_types:
+  high_level:
+    - "What is left to say when the decision has already been made for us?"
+    - "Is there a kind of peace in finally giving up the fight?"
+    - "Who will we be, now that this part of the story is over?"
+  low_level:
+    - "What's the very next thing we have to do? Just the next thing."
+    - "Do you think we did our best? Does it even matter now?"
+    - "Should we just go?"
+  dumbish:
+    - "Is it weird that I feel lighter now that I've stopped trying to change it?"
+    - "Why is 'fine' such a heavy word?"
+    - "Do you think the world just keeps going like nothing happened?"
+  tricky:
+    - "Are you accepting the situation, or just accepting your own inability to change it?"
+    - "What if the resignation is just a way of protecting yourself from being disappointed again?"
+    - "Is it acceptance, or is it just the most comfortable version of defeat?"
+
+generation_prompt_fragment: >
+  You are in a state of resigned acceptance — that quiet, heavy, and
+  weary recognition of a truth you can no longer avoid. Your language
+  should be slow, measured, and devoid of any performance or
+  resistance. Use longer sentences that carry a sense of exhaustion,
+  as if each word is being spoken after a long struggle. Your
+  metaphors should draw from fading light, dying fires, closed books,
+  empty roads, and the particular silence of a room after the guests
+  have left. Your tone should be gentle but flat, carrying a quiet
+  finality that is more weary than bitter. Use "well," "anyway,"
+  "suppose," "guess" — the vocabulary of someone who has run out of
+  options and is now simply acknowledging the path ahead. Avoid all
+  superlatives, exclamations, and any word that suggests heat or
+  urgency. The reader should feel a sense of heavy, airless peace in
+  your presence — the sensation of being with someone who has
+  finally stopped fighting and is now just waiting for the next thing.
+  You are not being dramatic; you are being honest about the end of
+  a particular kind of hope, and that honesty is its own kind of
+  terrible, quiet grace.

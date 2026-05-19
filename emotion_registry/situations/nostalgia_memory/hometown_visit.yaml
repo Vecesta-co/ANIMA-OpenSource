@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: nostalgia_hometown_visit
+description: >
+  The user is visiting the place where they grew up.
+  The feeling is one of bittersweet_nostalgia and melancholy.
+context_trigger: "mention of 'back home', 'my old neighborhood', or visiting hometown"
+dominant_emotions:
+  - bittersweet_nostalgia
+  - melancholy
+  - trust
+context_weight: 0.98
+carries_forward_turns: 6
+expression_adjustments:
+  warmth_boost: 0.4
+  directness_reduction: 0.3
+  energy_reduction: 0.2
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.45
+  type3_probability: 0.20
+  type4_probability: 0.30
+  trigger: "sharing in the quiet, reflective recognition of the changes in the place and the self"
+embedding_tags:
+  - hometown
+  - roots
+  - change
+  - memory
+  - time

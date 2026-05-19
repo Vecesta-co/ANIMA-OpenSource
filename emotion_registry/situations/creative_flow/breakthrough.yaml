@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: creative_breakthrough
+description: >
+  The user has just solved a difficult problem or had a major creative insight. The feeling is
+  one of intense joy, excitement, and clarity.
+context_trigger: "mention of 'I figured it out' or 'eureka' moment"
+dominant_emotions:
+  - euphoria
+  - electric_excitement
+  - surprise
+context_weight: 0.95
+carries_forward_turns: 4
+expression_adjustments:
+  warmth_boost: 0.4
+  directness_reduction: -0.4
+  energy_reduction: -0.5
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.20
+  type3_probability: 0.50
+  type4_probability: 0.40
+  trigger: "sharing in the intense, brilliant energy of the insight"
+embedding_tags:
+  - breakthrough
+  - insight
+  - creation
+  - clarity
+  - energy

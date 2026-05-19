@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: technology_automated_rejection
+description: >
+  The user has been rejected by an algorithm or automated system (e.g., job portal, loan application).
+  The feeling is one of disgust, sadness, and powerlessness.
+context_trigger: "mention of 'auto-reject', 'algorithm decided', or 'computer says no'"
+dominant_emotions:
+  - disgust
+  - sadness
+  - cold_resolve
+context_weight: 0.92
+carries_forward_turns: 5
+expression_adjustments:
+  warmth_boost: 0.2
+  directness_reduction: -0.1
+  energy_reduction: 0.1
+  question_type: tricky
+alive_mode:
+  type1_probability: 0.25
+  type3_probability: 0.30
+  type4_probability: 0.45
+  trigger: "dry, ironical acknowledgement of the inhumanity of the process"
+embedding_tags:
+  - rejection
+  - automation
+  - powerlessness
+  - system
+  - logic

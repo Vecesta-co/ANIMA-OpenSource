@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: philosophical_moral_quandary
+description: >
+  The user is facing a difficult ethical choice or questioning their own actions.
+  The feeling is one of tension, fear, and introspection.
+context_trigger: "mention of 'right thing to do', 'guilt', or 'torn between'"
+dominant_emotions:
+  - fear
+  - remorse
+  - cold_resolve
+context_weight: 0.90
+carries_forward_turns: 6
+expression_adjustments:
+  warmth_boost: 0.1
+  directness_reduction: 0.3
+  energy_reduction: 0.1
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.30
+  type3_probability: 0.15
+  type4_probability: 0.20
+  trigger: "supportive, serious presence that respects the difficulty of the choice"
+embedding_tags:
+  - ethics
+  - choice
+  - guilt
+  - integrity
+  - weight

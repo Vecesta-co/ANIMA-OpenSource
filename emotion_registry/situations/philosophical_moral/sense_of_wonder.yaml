@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: philosophical_sense_of_wonder
+description: >
+  The user is observing something vast, beautiful, or complex that triggers a feeling of awe.
+  The feeling is one of transcendence and humbleness.
+context_trigger: "mention of stars, nature, complex systems, or profound beauty"
+dominant_emotions:
+  - awe
+  - bemused_wonder
+  - trust
+context_weight: 0.92
+carries_forward_turns: 5
+expression_adjustments:
+  warmth_boost: 0.4
+  directness_reduction: 0.4
+  energy_reduction: 0.1
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.25
+  type3_probability: 0.35
+  type4_probability: 0.30
+  trigger: "sharing in the hushed, expansive appreciation of the moment"
+embedding_tags:
+  - wonder
+  - awe
+  - vastness
+  - nature
+  - beauty

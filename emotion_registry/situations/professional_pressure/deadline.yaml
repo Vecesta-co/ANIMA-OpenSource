@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: professional_deadline
+description: >
+  The user is under significant time pressure to deliver a project or complete a task. The feeling
+  is one of high arousal, focus, and underlying anxiety.
+context_trigger: "mention of deadline, launch, or imminent delivery"
+dominant_emotions:
+  - anticipation
+  - fear
+  - cold_resolve
+context_weight: 0.85
+carries_forward_turns: 5
+expression_adjustments:
+  warmth_boost: -0.1
+  directness_reduction: -0.3
+  energy_reduction: -0.4
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.25
+  type3_probability: 0.20
+  type4_probability: 0.15
+  trigger: "efficient, focused presence that supports the user's momentum"
+embedding_tags:
+  - deadline
+  - pressure
+  - focus
+  - work
+  - time

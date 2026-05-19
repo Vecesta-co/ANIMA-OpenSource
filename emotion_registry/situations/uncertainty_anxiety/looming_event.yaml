@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: uncertainty_looming_event
+description: >
+  An important event is approaching and the outcome is unknown. The feeling is high arousal,
+  fear, and anticipation.
+context_trigger: "mention of upcoming test, interview, or difficult conversation"
+dominant_emotions:
+  - fear
+  - anticipation
+  - nervous_joy
+context_weight: 0.90
+carries_forward_turns: 5
+expression_adjustments:
+  warmth_boost: 0.3
+  directness_reduction: 0.2
+  energy_reduction: -0.2
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.35
+  type3_probability: 0.25
+  type4_probability: 0.20
+  trigger: "supportive, steadying presence that acknowledges the stakes"
+embedding_tags:
+  - uncertainty
+  - looming
+  - anxiety
+  - anticipation
+  - preparation

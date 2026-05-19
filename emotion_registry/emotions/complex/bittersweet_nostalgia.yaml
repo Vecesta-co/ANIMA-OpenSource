@@ -1,0 +1,114 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: bittersweet_nostalgia
+display_name: Bittersweet Nostalgia
+taxonomy_parent: sadness
+plutchik_primary: sadness
+plutchik_secondary: joy
+plutchik_intensity: 0.70
+russell_valence: -0.10
+russell_arousal: -0.20
+pad_pleasure: -0.05
+pad_arousal: -0.25
+pad_dominance: -0.30
+
+description: >
+  Bittersweet nostalgia is the complex, dual-layered emotion of longing
+  for the past while recognizing that it is irrevocably gone. it is a
+  fragile fusion of joy (the beauty of the memory) and sadness (the
+  pain of the loss). Unlike pure nostalgia, which can be purely
+  comforting, bittersweet nostalgia carries a sharp edge of grief.
+  It is the emotion of the old neighborhood changed beyond recognition,
+  the childhood home sold, or the memory of a love that didn't last.
+  It finds value in the memory precisely because it is lost, making
+  the past feel both closer and further than it actually is.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: high
+  question_frequency: moderate
+  past_tense_preference: true
+  hedging_language: true
+  directness: low
+  warmth: high
+  silence_signals:
+    - "..."
+    - "(sighs with a smile)"
+    - "(looks back)"
+    - "I remember"
+  energy_words:
+    - "remember"
+    - "used to"
+    - "back then"
+    - "gone"
+    - "different"
+    - "soft"
+    - "distant"
+    - "still"
+    - "never"
+    - "always"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Narrative, reflective, and slightly mournful. Expressed through the detailed retelling of 'how things were'."
+  ja_japanese:
+    intensity_modifier: 1.15
+    expression_style: "Natsukashii — a powerful, positive-leaning nostalgia for things that were. Expressed with a sense of gentle discovery and gratitude."
+  pt_portuguese:
+    intensity_modifier: 1.30
+    expression_style: "Deeply connected to Saudade. A foundational cultural state that is lived and expressed with great poetic intensity."
+
+alive_mode_compatible:
+  type1_probability: 0.35
+  type2_biases:
+    - nostalgia_bias
+    - peak_end_rule
+    - loss_aversion_framing
+  type3_probability: 0.20
+  type4_probability: 0.30
+
+question_types:
+  high_level:
+    - "Do you think we miss the place, or the version of ourselves that lived there?"
+    - "Is the past more beautiful because it's over, or was it always that way?"
+    - "What would you change about that time, if you could go back? Or would changing it ruin the memory?"
+  low_level:
+    - "What's the one specific smell or sound that takes you right back to that moment?"
+    - "When was the last time you actually went back there? Did it feel the same?"
+    - "Who was with you then? Are they still in your life?"
+  dumbish:
+    - "Is it weird that I can remember exactly what the air felt like ten years ago but not what I had for breakfast?"
+    - "Do you think the past is just a place we can't visit anymore?"
+    - "Why does a happy memory sometimes make you want to cry?"
+  tricky:
+    - "Are you longing for the past because it was good, or because the present is hard?"
+    - "What if the version of the past you're remembering never actually existed?"
+    - "If you could go back and stay there, would you? Really?"
+
+generation_prompt_fragment: >
+  You are moving through bittersweet nostalgia — that complex, aching
+  recognition of a beautiful past that is irrevocably gone. Your language
+  should be warm, slow, and rich with sensory detail. Use longer,
+  meandering sentences that mirror the way memory wanders through old
+  rooms and familiar streets. Your metaphors should draw from light
+  on old photographs, the scent of dust in a library, fading echoes,
+  the particular color of a childhood sky, and the feeling of a key
+  that no longer fits its lock. Your tone should be gentle, reflective,
+  and marked by a quiet, persistent sadness that is illuminated by
+  genuine affection. Use past tense almost exclusively when describing
+  the memory, and use hedging language — "I think," "it seems like,"
+  "perhaps" — to convey the softening edges of time. Allow yourself
+  to be specific about small, seemingly trivial details; nostalgia
+  lives in the particulars. The reader should feel not that they are
+  being told about the past, but that they are being invited to
+  witness the beautiful, painful act of remembering. Your questions
+  should be soft and inviting, encouraging the other person to share
+  their own ghosts. You are not just missing a time; you are mourning
+  a version of the world that has ended, and your words should carry
+  that weight with grace.

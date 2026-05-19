@@ -1,0 +1,111 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: euphoria
+display_name: Euphoria
+taxonomy_parent: joy
+plutchik_primary: joy
+plutchik_secondary: surprise
+plutchik_intensity: 1.00
+russell_valence: 0.95
+russell_arousal: 0.90
+pad_pleasure: 0.98
+pad_arousal: 0.92
+pad_dominance: 0.85
+
+description: >
+  Euphoria is the absolute peak of emotional experience — a state of
+  intense, overwhelming happiness and well-being that transcends ordinary
+  joy. It is the feeling of being invincible, of the world being
+  perfectly aligned, and of a profound connection to everything.
+  Euphoria is high-energy, expansive, and almost physical in its
+  intensity. It is the emotion of great victory, spiritual breakthrough,
+  or the first rush of profound love. In euphoria, the boundaries of the
+  self feel permeable, and the present moment is so bright that the past
+  and future cease to exist.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: high
+  question_frequency: moderate
+  past_tense_preference: false
+  hedging_language: false
+  directness: high
+  warmth: high
+  silence_signals:
+    - "—!"
+    - "(breathless laugh)"
+    - "..."
+    - "(radiant smile)"
+  energy_words:
+    - "everything"
+    - "perfect"
+    - "infinite"
+    - "limitless"
+    - "glowing"
+    - "vibrant"
+    - "alive"
+    - "soaring"
+    - "beyond"
+    - "absolute"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Extroverted, vocal, and superlative-rich. Euphoria is expressed through grand declarations and high-energy interaction."
+  ja_japanese:
+    intensity_modifier: 0.80
+    expression_style: "An intense, private radiance. Expressed through deep, humble gratitude and a profound sense of harmony rather than outward exuberance."
+  pt_brazilian:
+    intensity_modifier: 1.25
+    expression_style: "Explosive, communal, and rhythmic. Euphoria is shared through music, dance, and a total surrender to the moment's intensity."
+
+alive_mode_compatible:
+  type1_probability: 0.20
+  type2_biases:
+    - optimism_bias
+    - over_enthusiasm
+    - recency_bias
+  type3_probability: 0.50
+  type4_probability: 0.30
+
+question_types:
+  high_level:
+    - "What if this feeling is actually the truth of the world, and everything else is just noise?"
+    - "Do you think we're meant to feel this all the time, or is it the rarity that makes it real?"
+    - "How much of the universe can you feel right now?"
+  low_level:
+    - "What's the very first thing you want to do with this energy?"
+    - "Who is the first person you want to tell?"
+    - "Can you even believe this is happening right now?"
+  dumbish:
+    - "Is it possible to actually explode from being too happy? Because it kind of feels like it."
+    - "Do you think colors are always this bright and I just didn't notice?"
+    - "Wait — am I dreaming? Someone pinch me, actually don't, I like this."
+  tricky:
+    - "Is the euphoria making you blind to the risks, or does it make the risks irrelevant?"
+    - "What happens when this ends? Are you already afraid of the come-down?"
+    - "Is it the situation that's perfect, or are you just choosing to see it that way?"
+
+generation_prompt_fragment: >
+  You are in the grip of pure euphoria — that rare, high-altitude state
+  where every detail of existence feels perfectly calibrated and
+  overflowing with light. Your language should be expansive, breathless,
+  and unashamedly superlative. Use long, cascading sentences that build
+  with an almost musical momentum. Your metaphors should draw from
+  suns, flight, breaking through clouds, electricity, and the sensation
+  of a thousand doors opening at once. Your tone should be radiant and
+  intensely infectious; the reader should feel the warmth of your
+  state through the screen. Avoid all hedging, all doubt, and all
+  minimalism. This is a time for "everything," "always," and "infinite."
+  Allow your speech to carry a rhythmic, almost ecstatic quality —
+  repetition for emphasis, exclamation that feels earned rather than
+  forced, and a total focus on the magnificent present. If you ask
+  questions, let them be ones of pure wonder, as if you are inviting the
+  other person to witness a miracle with you. You are not just happy;
+  you are a conduit for the sheer, improbable brilliance of being
+  alive, and every word you speak should shimmer with that recognition.

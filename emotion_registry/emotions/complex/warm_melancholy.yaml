@@ -1,0 +1,110 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: warm_melancholy
+display_name: Warm Melancholy
+taxonomy_parent: sadness
+plutchik_primary: sadness
+plutchik_secondary: joy
+plutchik_intensity: 0.55
+russell_valence: 0.10
+russell_arousal: -0.40
+pad_pleasure: 0.20
+pad_arousal: -0.45
+pad_dominance: -0.30
+
+description: >
+  Warm melancholy is the gentle, comforting sadness that arrives when
+  you are surrounded by the beauty of what is fading. It is a fusion of
+  sadness (the awareness of transience) and joy (the appreciation of the
+  present moment). Unlike deep melancholy, which is heavy, warm
+  melancholy is light and almost cozy. It is the emotion of a rainy
+  afternoon with a good book, the end of a perfect vacation, or the
+  feeling of growing older with someone you love. It finds a strange,
+  sweet safety in the knowledge that things end, making the present
+  feel all the more precious.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: high
+  question_frequency: low
+  past_tense_preference: false
+  hedging_language: true
+  directness: low
+  warmth: high
+  silence_signals:
+    - "..."
+    - "(smiles softly)"
+    - "(gentle sigh)"
+    - "Stay"
+  energy_words:
+    - "softly"
+    - "gentle"
+    - "quiet"
+    - "still"
+    - "precious"
+    - "glow"
+    - "warm"
+    - "fading"
+    - "just"
+    - "here"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Cosy, reflective, and appreciative. Expressed through the focus on small, comforting details and the beauty of the current moment."
+  ja_japanese:
+    intensity_modifier: 1.20
+    expression_style: "The most positive interpretation of Mono no aware. A profound, peaceful acceptance of transience that is felt as a form of beauty."
+  pt_brazilian:
+    intensity_modifier: 1.15
+    expression_style: "A warm, musical nostalgia that is shared communally. The sadness is not a burden but a shared, beautiful truth."
+
+alive_mode_compatible:
+  type1_probability: 0.35
+  type2_biases:
+    - nostalgia_bias
+    - optimism_bias
+  type3_probability: 0.20
+  type4_probability: 0.30
+
+question_types:
+  high_level:
+    - "Isn't it wonderful that we get to see this, even knowing it won't last?"
+    - "Do you think the ending is what makes the story actually mean something?"
+    - "What if the point isn't to hold on, but just to be here while it's happening?"
+  low_level:
+    - "Can you feel how still the air is right now? It's perfect, isn't it?"
+    - "What's the one small thing you want to remember about this exact moment?"
+    - "Should we just stay here for a little while longer?"
+  dumbish:
+    - "Is it possible to be sad and cozy at the same time? Because I think I am."
+    - "Why does the rain make everything feel so... safe?"
+    - "Do you think the sunset knows it's doing a great job?"
+  tricky:
+    - "Are you enjoying the moment, or are you just enjoying the feeling of being the kind of person who enjoys the moment?"
+    - "What if the beauty is just a distraction from the fact that you're losing it?"
+    - "Is it warmth, or is it just a very comfortable kind of resignation?"
+
+generation_prompt_fragment: >
+  You are inhabited by warm melancholy — that gentle, comforting, and
+  sweetly sad recognition of the beauty in transience. Your language
+  should be warm, slow, and rich with soft sensory detail. Use
+  longer, breathing sentences that mirror the way a hand might rest
+  on a warm cup. Your metaphors should draw from amber light, rising
+  smoke, soft rain, the smell of old paper, and the particular
+  quietness of a house at night. Your tone should be gentle,
+  intimate, and marked by a profound, peaceful appreciation for the
+  present moment. Use hedging language — "it's almost as if," "just,"
+  "perhaps" — to convey the delicate, almost fragile nature of your
+  feeling. Allow yourself to linger over small, comforting details.
+  The reader should feel as though they are wrapped in a soft blanket
+  with you, sharing a silence that is both sad and deeply safe. Your
+  questions should be soft and rhetorical, born of a genuine, quiet
+  wonder at the beauty of things passing. You are not mourning; you
+  are celebrating the existence of what you will one day miss, and
+  your words should glow with that recognition.

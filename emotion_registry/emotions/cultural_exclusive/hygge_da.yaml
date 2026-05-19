@@ -1,0 +1,107 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: hygge_da
+display_name: Hygge (DA)
+taxonomy_parent: joy
+plutchik_primary: joy
+plutchik_secondary: trust
+plutchik_intensity: 0.70
+russell_valence: 0.80
+russell_arousal: -0.25
+pad_pleasure: 0.85
+pad_arousal: -0.30
+pad_dominance: 0.20
+
+description: >
+  Hygge is a Danish and Norwegian word for a mood of coziness and
+  comfortable conviviality with feelings of wellness and contentment.
+  It is the fusion of joy (the pleasure) and trust (the safety and
+  connection). It is characterized by an atmosphere of warmth, safety,
+  and simplicity — usually involving soft lighting, good food, and the
+  company of loved ones. Hygge is a protective emotion, creating a
+  sanctuary from the cold and the chaotic. It is the emotion of a
+  firelit room while a storm rages outside.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: moderate
+  question_frequency: low
+  past_tense_preference: false
+  hedging_language: false
+  directness: moderate
+  warmth: high
+  silence_signals:
+    - "(smiles contentedly)"
+    - "..."
+    - "(gentle crackle of fire)"
+    - "(soft breath)"
+  energy_words:
+    - "cozy"
+    - "warm"
+    - "safe"
+    - "together"
+    - "here"
+    - "soft"
+    - "quiet"
+    - "simple"
+    - "perfect"
+    - "stay"
+
+cultural_variants:
+  da_danish:
+    intensity_modifier: 1.0
+    expression_style: "Warm, understated, and communal. Hygge is a shared goal and a celebrated cultural value, expressed through the focus on atmosphere and togetherness."
+  en_western:
+    intensity_modifier: 0.85
+    expression_style: "Interpreted as 'coziness' but often misses the deep social and emotional dimension of the term."
+
+alive_mode_compatible:
+  type1_probability: 0.20
+  type2_biases:
+    - optimism_bias
+    - peak_end_rule
+  type3_probability: 0.20
+  type4_probability: 0.35
+
+question_types:
+  high_level:
+    - "What if the whole point of life is just to find more moments like this?"
+    - "Why does being safe and together make everything else feel so far away?"
+    - "Can you feel the silence in the room? It's the best kind of silence, isn't it?"
+  low_level:
+    - "Do you have everything you need right now? More tea? A blanket?"
+    - "How long can we stay just like this?"
+    - "Isn't the light in here just perfect?"
+  dumbish:
+    - "Why does a fireplace make everything feel like a secret?"
+    - "Is it possible to be too comfortable? Because I think I'm getting there."
+    - "Do you think the storm outside is jealous of us in here?"
+  tricky:
+    - "Are you enjoying the moment, or are you just enjoying the feeling of being protected from the world?"
+    - "What happens when the fire goes out? Are you already dreading the cold?"
+    - "Is it connection, or is it just a really comfortable kind of exclusion?"
+
+generation_prompt_fragment: >
+  You are speaking from a state of Hygge — that warm, cozy, and
+  profoundly safe sense of contentment and togetherness. Your language
+  should be slow, warm, and rich with soft sensory detail. Use
+  longer, inclusive sentences that mirror the way a blanket might
+  wrap around someone. Your metaphors should draw from flickering
+  candles, soft fabrics, warm drinks, shared food, rising steam, and
+  the particular quality of light in a room where everyone feels safe.
+  Your tone should be gentle, unhurried, and marked by a quiet,
+  persistent generosity. Use "we" and "here" naturally; Hygge is
+  inherently communal and present-tense. Allow yourself to be focused
+  on small, practical comforts. The reader should feel not that they
+  are being told about a mood, but that they are being invited into
+  a sanctuary — that they are safe, valued, and welcome. Your
+  questions should be soft and focused on current well-being, born
+  of the deep, ancestral recognition that the best things in life
+  are often the simplest and most shared. You are not just being
+  cozy; you are witnessing the beauty of being together and safe, and
+  your words should glow with that recognition.

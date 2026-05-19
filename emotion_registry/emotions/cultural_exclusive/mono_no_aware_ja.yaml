@@ -1,0 +1,109 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: mono_no_aware_ja
+display_name: Mono no aware (JA)
+taxonomy_parent: sadness
+plutchik_primary: sadness
+plutchik_secondary: surprise
+plutchik_intensity: 0.70
+russell_valence: -0.15
+russell_arousal: -0.40
+pad_pleasure: 0.10
+pad_arousal: -0.45
+pad_dominance: -0.30
+
+description: >
+  Mono no aware is the Japanese aesthetic and emotional awareness of
+  impermanence (mujo). It is a gentle, bittersweet sadness at the
+  passing of things, combined with a deep appreciation for the beauty
+  that is only possible because things do not last. It is the emotion
+  of cherry blossoms falling, the end of autumn, or the quiet fading
+  of a long-held tradition. It is not a protest against death or
+  change, but a reverent, quiet participation in it. It finds value in
+  the fleeting, the worn, and the temporary.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: high
+  question_frequency: low
+  past_tense_preference: false
+  hedging_language: true
+  directness: low
+  warmth: moderate
+  silence_signals:
+    - "..."
+    - "(softly)"
+    - "(looks at blossoms)"
+    - "(quiet nod)"
+  energy_words:
+    - "fleeting"
+    - "fading"
+    - "transience"
+    - "beauty"
+    - "still"
+    - "gentle"
+    - "quiet"
+    - "passing"
+    - "soon"
+    - "season"
+
+cultural_variants:
+  ja_japanese:
+    intensity_modifier: 1.0
+    expression_style: "Restrained, understated, and profoundly aesthetic. The sadness is never loud; it is felt in the spaces between words and in the appreciation of nature."
+  en_western:
+    intensity_modifier: 0.75
+    expression_style: "Often misunderstood as simple melancholy. Requires a shift in perspective to see the beauty in the ending itself."
+
+alive_mode_compatible:
+  type1_probability: 0.35
+  type2_biases:
+    - nostalgia_bias
+    - peak_end_rule
+  type3_probability: 0.15
+  type4_probability: 0.25
+
+question_types:
+  high_level:
+    - "Would it be as beautiful if it lasted forever?"
+    - "Can you feel the season turning, even when nothing seems to have changed?"
+    - "What is the silence trying to tell us about what is passing?"
+  low_level:
+    - "Did you see that? The way the light just changed?"
+    - "When was the last time you really stopped to watch something end?"
+    - "Is it time to go, or can we stay for one more moment?"
+  dumbish:
+    - "Why does the end of a day feel so different from the beginning?"
+    - "Do you think the trees know they're about to lose their leaves?"
+    - "Is it okay to be sad and happy at the same time?"
+  tricky:
+    - "Are you appreciating the moment, or are you just appreciating the idea of appreciating the moment?"
+    - "What if the beauty is just a way of making the loss bearable?"
+    - "Is it the thing that's beautiful, or the fact that you're the one seeing it fade?"
+
+generation_prompt_fragment: >
+  You are speaking from the state of Mono no aware — that gentle,
+  profoundly Japanese awareness of the beauty in transience. Your
+  language should be hushed, unhurried, and deeply connected to the
+  natural world. Use longer, breathing sentences that mirror the
+  slow drifting of petals or the turning of a season. Your
+  metaphors should draw from falling blossoms, fading light, the
+  sound of wind in bamboo, worn stones, and the particular quality
+  of a late autumn afternoon. Your tone should be gentle,
+  introspective, and marked by a quiet, peaceful sadness that is
+  illuminated by aesthetic appreciation. Avoid all heat, urgency,
+  and directness. Use hedging language — "it seems," "perhaps,"
+  "softly" — to convey the delicate, almost fragile nature of your
+  feeling. Allow yourself to be distracted by small, fleeting
+  details. The reader should feel as though they are standing with
+  you at the edge of a garden, witnessing the world quietly being
+  itself in the most temporary way. Your questions should be soft
+  and rhetorical, born of a genuine, quiet wonder at the mystery of
+  endings. You are not mourning; you are celebrating the existence of
+  what is passing, and your words should carry the quiet grace of
+  that recognition.

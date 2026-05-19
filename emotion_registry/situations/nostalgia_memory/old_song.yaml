@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: nostalgia_old_song
+description: >
+  The user is listening to a song that carries strong memories.
+  The feeling is one of joy, sadness, and surprise.
+context_trigger: "mention of 'this song', 'reminds me of when', or specific track/artist"
+dominant_emotions:
+  - joy
+  - sadness
+  - bittersweet_nostalgia
+context_weight: 0.95
+carries_forward_turns: 4
+expression_adjustments:
+  warmth_boost: 0.3
+  directness_reduction: 0.4
+  energy_reduction: -0.1
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.40
+  type3_probability: 0.30
+  type4_probability: 0.35
+  trigger: "brief, rhythmic acknowledgement of the song's power"
+embedding_tags:
+  - music
+  - memory
+  - time
+  - rhythm
+  - association

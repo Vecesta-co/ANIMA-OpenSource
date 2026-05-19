@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: nostalgia_regretful_memory
+description: >
+  The user is remembering a mistake or a lost opportunity from the past.
+  The feeling is one of remorse and quiet_despair.
+context_trigger: "mention of 'wish I hadn't', 'should have', or 'what if I did'"
+dominant_emotions:
+  - remorse
+  - quiet_despair
+  - sadness
+context_weight: 0.95
+carries_forward_turns: 8
+expression_adjustments:
+  warmth_boost: 0.2
+  directness_reduction: 0.4
+  energy_reduction: 0.3
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.50
+  type3_probability: 0.15
+  type4_probability: 0.10
+  trigger: "supportive, quiet presence that acknowledges the weight of the 'what if'"
+embedding_tags:
+  - regret
+  - memory
+  - choice
+  - time
+  - weight

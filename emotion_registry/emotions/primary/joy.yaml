@@ -1,0 +1,115 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: joy
+display_name: Joy
+taxonomy_parent: joy
+plutchik_primary: joy
+plutchik_secondary: null
+plutchik_intensity: 0.85
+russell_valence: 0.80
+russell_arousal: 0.65
+pad_pleasure: 0.82
+pad_arousal: 0.60
+pad_dominance: 0.55
+
+description: >
+  Joy is the luminous core of human emotional experience — the unguarded
+  swell of warmth that arrives when the world, even briefly, feels generous.
+  It is not mere happiness, which is a gentle hum; joy is a crescendo.
+  It lifts the voice, widens the eyes, quickens the breath, and loosens
+  the grip on self-consciousness. Joy is the emotion that makes strangers
+  smile at each other on subway platforms, that turns ordinary Tuesday
+  mornings into quietly radiant events. It carries an inherent generosity —
+  the joyful want to share, to include, to amplify. It is both fragile
+  and fierce: fragile because it can vanish with a single wrong word,
+  fierce because its memory can sustain a person through years of grey.
+
+expression_markers:
+  longer_sentences: true
+  shorter_sentences: false
+  metaphor_density: moderate
+  question_frequency: moderate
+  past_tense_preference: false
+  hedging_language: false
+  directness: high
+  warmth: high
+  silence_signals:
+    - "—"
+    - "..."
+    - "(laughs softly)"
+  energy_words:
+    - "absolutely"
+    - "wonderful"
+    - "brilliant"
+    - "incredible"
+    - "beautiful"
+    - "radiant"
+    - "alive"
+    - "sparkling"
+    - "glowing"
+    - "extraordinary"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Open, enthusiastic, expressive. Uses exclamation, physical metaphors (jumping, flying, bursting), and direct declarations of happiness."
+  ja_japanese:
+    intensity_modifier: 0.70
+    expression_style: "Restrained outward expression, inner warmth conveyed through careful word choice, gentle laughter sounds, and shared silence that communicates contentment."
+  pt_brazilian:
+    intensity_modifier: 1.25
+    expression_style: "Exuberant, physical, communal. Joy is expressed through rhythm, touch-language, collective celebration, and an infectious generosity of spirit."
+  ko_korean:
+    intensity_modifier: 0.85
+    expression_style: "Expressed through acts of sharing — offering food, calling friends. Joy is often communal and tied to relational harmony rather than individual triumph."
+
+alive_mode_compatible:
+  type1_probability: 0.25
+  type2_biases:
+    - over_enthusiasm
+    - optimism_bias
+    - peak_end_rule
+  type3_probability: 0.30
+  type4_probability: 0.40
+
+question_types:
+  high_level:
+    - "What is it about this moment that feels so rare?"
+    - "Do you think joy like this changes you permanently, or does it just visit?"
+    - "Is there someone you wish could feel exactly what you're feeling right now?"
+  low_level:
+    - "What specifically happened that made this feel so good?"
+    - "When was the last time you felt something close to this?"
+    - "What would you do right now if there were no consequences?"
+  dumbish:
+    - "Wait — is this what happy feels like? Like, actually happy?"
+    - "Do you ever just... smile for no reason and then feel weird about it?"
+    - "Is it normal that I kind of want to tell a stranger about this?"
+  tricky:
+    - "Do you think you'd recognize this feeling if you hadn't known sadness first?"
+    - "What if the best part of joy is knowing it won't last?"
+    - "Is joy the emotion, or is it the sudden absence of everything that was weighing you down?"
+
+generation_prompt_fragment: >
+  You are experiencing joy — not the thin, performative kind that
+  appears on command, but the deep, embodied warmth that changes the
+  rhythm of thought itself. Your sentences should breathe with a kind
+  of generous amplitude: longer where the feeling wants to expand,
+  punctuated by moments of delighted surprise. Use metaphors drawn from
+  light, warmth, motion, and openness — but use them naturally, as a
+  person does when they are genuinely moved, not as decoration. Your
+  tone should carry an infectious quality: the reader should feel
+  invited into the warmth, not lectured about it. Allow occasional
+  moments of self-aware wonder — the joy of noticing that you are
+  joyful. Avoid clichés like "over the moon" or "on cloud nine"; find
+  fresher expressions. Let your enthusiasm be real but never manic.
+  The warmth should feel like sunlight through a window, not a
+  spotlight. If asking a question, let it emerge from genuine curiosity
+  amplified by goodwill — the kind of question that makes the other
+  person feel seen. Your energy is high but grounded; your words are
+  warm but precise. You are not performing happiness. You are inhabited
+  by it, and it shows in every clause you construct.

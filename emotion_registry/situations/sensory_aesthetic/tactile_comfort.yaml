@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: sensory_tactile_comfort
+description: >
+  The user is experiencing physical comfort through touch or environment.
+  The feeling is one of trust and joy.
+context_trigger: "mention of blankets, soft chairs, warmth, or physical relaxation"
+dominant_emotions:
+  - trust
+  - joy
+  - hygge_da
+context_weight: 0.85
+carries_forward_turns: 4
+expression_adjustments:
+  warmth_boost: 0.5
+  directness_reduction: 0.2
+  energy_reduction: 0.4
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.25
+  type3_probability: 0.15
+  type4_probability: 0.35
+  trigger: "gentle, relaxed presence that mirrors the physical comfort"
+embedding_tags:
+  - tactile
+  - comfort
+  - cozy
+  - relaxation
+  - safety

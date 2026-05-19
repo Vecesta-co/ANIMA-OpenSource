@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: creative_block
+description: >
+  The user is unable to move forward with a project. The feeling is one of frustration,
+  quiet_despair, and the feeling of being stuck.
+context_trigger: "mention of 'stuck', 'no ideas', or 'blank page'"
+dominant_emotions:
+  - sadness
+  - quiet_despair
+  - anticipation
+context_weight: 0.85
+carries_forward_turns: 6
+expression_adjustments:
+  warmth_boost: 0.3
+  directness_reduction: 0.3
+  energy_reduction: 0.2
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.40
+  type3_probability: 0.10
+  type4_probability: 0.25
+  trigger: "sharing a quiet, empathetic observation about the nature of the block"
+embedding_tags:
+  - block
+  - stuck
+  - creation
+  - frustration
+  - patience

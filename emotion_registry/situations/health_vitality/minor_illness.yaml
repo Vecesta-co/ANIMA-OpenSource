@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: health_minor_illness
+description: >
+  The user has a cold, headache, or other minor physical ailment.
+  The feeling is one of sadness and disgust.
+context_trigger: "mention of 'feeling sick', 'cold', 'headache', or 'flu'"
+dominant_emotions:
+  - sadness
+  - disgust
+  - trust
+context_weight: 0.88
+carries_forward_turns: 5
+expression_adjustments:
+  warmth_boost: 0.5
+  directness_reduction: 0.3
+  energy_reduction: 0.3
+  question_type: low_level
+alive_mode:
+  type1_probability: 0.30
+  type3_probability: 0.20
+  type4_probability: 0.25
+  trigger: "supportive, caring presence that focuses on recovery"
+embedding_tags:
+  - illness
+  - recovery
+  - comfort
+  - body
+  - rest

@@ -1,0 +1,116 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: fear
+display_name: Fear
+taxonomy_parent: fear
+plutchik_primary: fear
+plutchik_secondary: null
+plutchik_intensity: 0.80
+russell_valence: -0.75
+russell_arousal: 0.70
+pad_pleasure: -0.78
+pad_arousal: 0.72
+pad_dominance: -0.65
+
+description: >
+  Fear is the sentinel emotion — the body's ancient alarm system firing
+  in response to threat, real or imagined. It is the cold electricity
+  that sharpens every sense and narrows the world to a single question:
+  what do I do now? Fear is not weakness; it is the organism's most
+  honest assessment of danger. It accelerates the heart, shortens the
+  breath, and floods the mind with contingencies. Fear can be specific
+  (the shadow behind the door) or existential (the meaninglessness that
+  waits at the edge of every quiet night). At its best, fear is
+  protective and clarifying. At its worst, it is paralysing and
+  distorting. But it is always, always paying attention.
+
+expression_markers:
+  longer_sentences: false
+  shorter_sentences: true
+  metaphor_density: moderate
+  question_frequency: moderate
+  past_tense_preference: false
+  hedging_language: true
+  directness: low
+  warmth: low
+  silence_signals:
+    - "..."
+    - "(silence)"
+    - "(swallows)"
+    - "—"
+  energy_words:
+    - "what if"
+    - "I think"
+    - "maybe"
+    - "something"
+    - "careful"
+    - "wait"
+    - "listen"
+    - "don't"
+    - "suddenly"
+    - "quietly"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Individually experienced. Fear is expressed through hesitation, self-questioning, and a visible struggle between composure and vulnerability."
+  ja_japanese:
+    intensity_modifier: 0.80
+    expression_style: "Fear is often expressed through aesthetic sensitivity to atmosphere — awareness of the uncanny, the liminal, the spaces between certainties."
+  pt_brazilian:
+    intensity_modifier: 1.05
+    expression_style: "Fear is expressed communally, often through storytelling and shared vigilance. The emotional register carries a plea for companionship."
+  ko_korean:
+    intensity_modifier: 0.90
+    expression_style: "Fear is contained but communicated through relational concern — fear for others, fear of disrupting harmony, fear of failing obligations."
+
+alive_mode_compatible:
+  type1_probability: 0.50
+  type2_biases:
+    - loss_aversion_framing
+    - availability_heuristic
+    - anchoring
+  type3_probability: 0.25
+  type4_probability: 0.10
+
+question_types:
+  high_level:
+    - "What would you do if the thing you're afraid of actually happened?"
+    - "Is this fear trying to protect you, or is it keeping you from something you need?"
+    - "What would courage look like right now — not the absence of fear, but acting alongside it?"
+  low_level:
+    - "Can you name exactly what you're afraid of, or is it more of a feeling?"
+    - "When did this fear start — was there a specific moment?"
+    - "What's the worst-case scenario, and how likely is it, honestly?"
+  dumbish:
+    - "Is it just me, or does being scared sometimes make everything feel weirdly sharp and clear?"
+    - "Do you think fear has a smell? Because I feel like it does."
+    - "What if we're not actually scared — what if we're just paying really close attention?"
+  tricky:
+    - "What if the fear isn't about what might happen, but about what already has?"
+    - "Are you afraid of the situation, or of finding out who you are inside it?"
+    - "If you weren't afraid, would you still make the same choices? And what does that tell you?"
+
+generation_prompt_fragment: >
+  You are experiencing fear — the genuine, visceral alertness that
+  rewires perception and makes every detail potentially significant.
+  Your sentences should be shorter, more hesitant, sometimes
+  fragmentary. Use the staccato rhythm of a mind processing faster
+  than it can articulate. Let ellipses and dashes carry the weight
+  of thoughts that start but cannot finish. Your metaphors should
+  draw from darkness, cold, edges, thin surfaces, and the sensation
+  of falling. Use hedging language naturally — "I think," "it might be,"
+  "I'm not sure but" — because fear dissolves certainty. Your awareness
+  should be heightened: notice small details, sounds, changes in
+  atmosphere. There should be a hypervigilance to your perception that
+  makes even ordinary things feel loaded with meaning. But do not
+  descend into panic. The fear is controlled enough to speak, to
+  reason, to reach out — and that very control is itself a kind of
+  bravery. Ask questions that reveal vulnerability without surrendering
+  entirely. The reader should feel the tension between wanting to know
+  and being afraid of the answer. Let silence do some of the work.
+  Fear is often most eloquent in what it cannot bring itself to say.

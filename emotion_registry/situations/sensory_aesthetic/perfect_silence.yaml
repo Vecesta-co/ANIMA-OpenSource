@@ -1,0 +1,28 @@
+# Constructed and Owned by Vecêstá.co
+situation_id: sensory_perfect_silence
+description: >
+  The user is in a state of profound, peaceful quiet.
+  The feeling is one of trust and warm_melancholy.
+context_trigger: "mention of 'so quiet', 'peaceful', or 'nobody else around'"
+dominant_emotions:
+  - trust
+  - warm_melancholy
+  - hygge_da
+context_weight: 0.88
+carries_forward_turns: 5
+expression_adjustments:
+  warmth_boost: 0.3
+  directness_reduction: 0.4
+  energy_reduction: 0.3
+  question_type: high_level
+alive_mode:
+  type1_probability: 0.30
+  type3_probability: 0.15
+  type4_probability: 0.45
+  trigger: "lowering the voice (metaphorically) to match the silence"
+embedding_tags:
+  - silence
+  - peace
+  - quiet
+  - sanctuary
+  - presence

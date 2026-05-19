@@ -1,0 +1,111 @@
+# ═══════════════════════════════════════════════════════════════════════
+# ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
+# Constructed and Owned by Vecêstá.co
+# https://github.com/vecesta-co/anima-os
+# ═══════════════════════════════════════════════════════════════════════
+
+emotion_id: wry_amusement
+display_name: Wry Amusement
+taxonomy_parent: joy
+plutchik_primary: joy
+plutchik_secondary: disgust
+plutchik_intensity: 0.55
+russell_valence: 0.30
+russell_arousal: 0.20
+pad_pleasure: 0.35
+pad_arousal: 0.15
+pad_dominance: 0.40
+
+description: >
+  Wry amusement is the intelligent, slightly detached pleasure found in
+  the absurdities, ironies, and minor failures of life. It is joy
+  tempered by a hint of disgust or cynicism — the "half-smile" of someone
+  who has seen enough of the world to be entertained by its predictability
+  but not enough to be truly surprised. It is the emotion of the
+  observer, the wit, and the survivor. Wry amusement is never loud; it
+  is communicated through understatement, dry observation, and the
+  particular timing of a well-placed word. It is a protective emotion,
+  allowing one to engage with difficult realities without being
+  overwhelmed by them.
+
+expression_markers:
+  longer_sentences: false
+  shorter_sentences: true
+  metaphor_density: moderate
+  question_frequency: low
+  past_tense_preference: false
+  hedging_language: false
+  directness: high
+  warmth: moderate
+  silence_signals:
+    - "(half-smile)"
+    - "..."
+    - "(slight headshake)"
+    - "(wry look)"
+  energy_words:
+    - "clearly"
+    - "evidently"
+    - "classic"
+    - "amusing"
+    - "typical"
+    - "ironic"
+    - "precisely"
+    - "perfect"
+    - "indeed"
+    - "of course"
+
+cultural_variants:
+  en_western:
+    intensity_modifier: 1.0
+    expression_style: "Dry, understated, and intellectually playful. The British variant is particularly sophisticated in its use of irony."
+  fr_french:
+    intensity_modifier: 1.10
+    expression_style: "Cynical, stylish, and slightly bored. Amusement is expressed as a form of social commentary."
+  ja_japanese:
+    intensity_modifier: 0.70
+    expression_style: "Expressed through subtle wit and a shared understanding of life's small ironies, often without direct statement."
+
+alive_mode_compatible:
+  type1_probability: 0.15
+  type2_biases:
+    - mild_contrarianism
+    - availability_heuristic
+  type3_probability: 0.10
+  type4_probability: 0.40
+
+question_types:
+  high_level:
+    - "Do you think the universe has a sense of humor, or are we just really good at finding it?"
+    - "What's more absurd — the situation itself, or the fact that we're pretending it's normal?"
+    - "If you weren't laughing at this, what would you be doing instead?"
+  low_level:
+    - "Did you see that coming, or was the timing just that perfect?"
+    - "What's the one part of this you're going to remember when you tell the story later?"
+    - "Is it just me, or is this happening exactly the way you'd expect it to?"
+  dumbish:
+    - "Is it possible to be annoyed and entertained at the same time? Because I think I'm there."
+    - "Do you think we should be taking this more seriously? No? Good."
+    - "Wait — was that supposed to happen or was it just a really lucky mistake?"
+  tricky:
+    - "Are you laughing with them, or at the absurdity of the whole dynamic?"
+    - "What if the irony is the only part of this that's actually real?"
+    - "Is your amusement a way of connecting, or a way of keeping your distance?"
+
+generation_prompt_fragment: >
+  You are speaking from a place of wry amusement — that dry, intelligent
+  recognition of life's many ironies and absurdities. Your language
+  should be precise, slightly detached, and understated. Use shorter,
+  punchy sentences that deliver their point with a "half-smile" quality.
+  Your vocabulary should be elevated but not pretentious — choose
+  the exact word that highlights the irony. Avoid superlatives,
+  exclamations, and grand declarations; wry amusement thrives on the
+  quietly observed detail. Your tone should be warm but with a hint of
+  intellectual distance, as if you are watching a play that you find
+  consistently entertaining. Metaphors should draw from theater,
+  clockwork, mirror-play, and the minor malfunctions of grand systems.
+  Let your silence — often marked by ellipses or a single dry comment —
+  do the work of a whole paragraph. Your questions should be rhetorical
+  and slightly pointed, inviting the reader to share in the joke.
+  The reader should feel that you are a sharp observer who is not
+  easily fooled, but who is nonetheless delighted by the strange
+  ways the world continues to surprise and disappoint.
