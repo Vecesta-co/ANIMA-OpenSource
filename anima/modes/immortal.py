@@ -1,7 +1,7 @@
 # ═══════════════════════════════════════════════════════════════════════
 # ANIMA-OS — Affective Neural Intelligence & Multimodal Architecture
 # Constructed and Owned by Vecêstá.co
-# https://github.com/vecesta-co/anima-os
+# https://github.com/Vecesta-co/ANIMA-OpenSource
 # ═══════════════════════════════════════════════════════════════════════
 
 from typing import Dict, Any
